@@ -1,0 +1,124 @@
+{
+  "toolVersions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0",
+    "pester": "6.2.0"
+  },
+  "config": {
+    "solution": "ResistorColorDuo.ps1",
+    "test": "ResistorColorDuo.tests.ps1",
+    "example": ".meta/ResistorColorDuo.example.ps1"
+  },
+  "reference": {
+    "totalCount": 7,
+    "passedCount": 7,
+    "failedCount": 0,
+    "skippedCount": 0
+  },
+  "cases": [
+    {
+      "name": "Test Get-ColorCodeValue.Brown and blac",
+      "input": [
+        "brown",
+        "black"
+      ],
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.Blue and grey",
+      "input": [
+        "blue",
+        "grey"
+      ],
+      "expected": 68,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.Yellow and violet",
+      "input": [
+        "yellow",
+        "violet"
+      ],
+      "expected": 47,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.White and red",
+      "input": [
+        "white",
+        "red"
+      ],
+      "expected": 92,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.Orange and orange",
+      "input": [
+        "orange",
+        "orange"
+      ],
+      "expected": 33,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.Ignore extra colors",
+      "input": [
+        "green",
+        "brown",
+        "orange"
+      ],
+      "expected": 51,
+      "passed": true
+    },
+    {
+      "name": "Test Get-ColorCodeValue.Black and brown, one-digit",
+      "input": [
+        "black",
+        "brown"
+      ],
+      "expected": 1,
+      "passed": true
+    }
+  ],
+  "microExamples": {
+    "cleanExplicitReturn": {
+      "input": {
+        "Tens": 1,
+        "Ones": 5
+      },
+      "expected": {
+        "value": 15,
+        "isArray": false
+      },
+      "actual": {
+        "value": 15,
+        "type": "System.Int32",
+        "isArray": false
+      }
+    },
+    "leakedOutputBeforeReturn": {
+      "input": {
+        "Tens": 1,
+        "Ones": 5
+      },
+      "expected": {
+        "value": [
+          10,
+          15
+        ],
+        "isArray": true,
+        "count": 2
+      },
+      "actual": {
+        "value": [
+          10,
+          15
+        ],
+        "type": "System.Object[]",
+        "isArray": true,
+        "count": 2
+      }
+    }
+  }
+}
