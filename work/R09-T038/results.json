@@ -1,0 +1,273 @@
+{
+  "task_id": "R09-T038",
+  "timestamp_utc": "2026-11-30T18:49:21.200194+00:00",
+  "resolved_metadata": {
+    "solution": [
+      {
+        "declared": "IsbnVerifier.ps1",
+        "resolved_relative": "IsbnVerifier.ps1"
+      }
+    ],
+    "test": [
+      {
+        "declared": "IsbnVerifier.tests.ps1",
+        "resolved_relative": "IsbnVerifier.tests.ps1"
+      }
+    ],
+    "example": [
+      {
+        "declared": ".meta/IsbnVerifier.example.ps1",
+        "resolved_relative": ".meta/IsbnVerifier.example.ps1"
+      }
+    ]
+  },
+  "invalid_metadata_fixtures": [
+    {
+      "fixture": "missing_reference",
+      "role": "example",
+      "injected_value": [
+        ".meta/MissingIsbnVerifier.example.ps1"
+      ],
+      "failed_as_expected": true,
+      "message": "files.example entry '.meta/MissingIsbnVerifier.example.ps1' does not exist at /private/var/folders/7t/bq58sx9s5wv_p295trl6k32r0000gn/T/r09-t038-missing_reference-5b_ll1ft/isbn-verifier/.meta/MissingIsbnVerifier.example.ps1."
+    },
+    {
+      "fixture": "missing_test",
+      "role": "test",
+      "injected_value": [
+        "MissingIsbnVerifier.tests.ps1"
+      ],
+      "failed_as_expected": true,
+      "message": "files.test entry 'MissingIsbnVerifier.tests.ps1' does not exist at /private/var/folders/7t/bq58sx9s5wv_p295trl6k32r0000gn/T/r09-t038-missing_test-l_o9cb76/isbn-verifier/MissingIsbnVerifier.tests.ps1."
+    },
+    {
+      "fixture": "outside_exercise_path",
+      "role": "editor",
+      "injected_value": [
+        "../outside-exercise.ps1"
+      ],
+      "failed_as_expected": true,
+      "message": "files.editor entry '../outside-exercise.ps1' contains parent traversal ('..') outside exercise."
+    }
+  ],
+  "tests_toml_summary": {
+    "total_entries": 21,
+    "enabled_count": 21,
+    "enabled_descriptions": [
+      "valid isbn",
+      "invalid isbn check digit",
+      "valid isbn with a check digit of 10",
+      "check digit is a character other than X",
+      "invalid check digit in isbn is not treated as zero",
+      "invalid character in isbn is not treated as zero",
+      "X is only valid as a check digit",
+      "only one check digit is allowed",
+      "X is not substituted by the value 10",
+      "valid isbn without separating dashes",
+      "isbn without separating dashes and X as check digit",
+      "isbn without check digit and dashes",
+      "too long isbn and no dashes",
+      "too short isbn",
+      "isbn without check digit",
+      "check digit of X should not be used for 0",
+      "empty isbn",
+      "input is 9 characters",
+      "invalid characters are not ignored after checking length",
+      "invalid characters are not ignored before checking length",
+      "input is too long but contains a valid isbn"
+    ]
+  },
+  "named_anchors": [
+    "IsbnVerifierTests",
+    "valid isbn",
+    "invalid isbn check digit"
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "reference_pester": {
+    "TotalCount": 21,
+    "PassedCount": 21,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "valid isbn",
+        "ExpandedName": "valid isbn",
+        "ExpandedPath": "IsbnVerifierTests.valid isbn",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "invalid isbn check digit",
+        "ExpandedName": "invalid isbn check digit",
+        "ExpandedPath": "IsbnVerifierTests.invalid isbn check digit",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "valid isbn with a check digit of 10",
+        "ExpandedName": "valid isbn with a check digit of 10",
+        "ExpandedPath": "IsbnVerifierTests.valid isbn with a check digit of 10",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "check digit is a character other than X",
+        "ExpandedName": "check digit is a character other than X",
+        "ExpandedPath": "IsbnVerifierTests.check digit is a character other than X",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "invalid check digit in isbn is not treated as zero",
+        "ExpandedName": "invalid check digit in isbn is not treated as zero",
+        "ExpandedPath": "IsbnVerifierTests.invalid check digit in isbn is not treated as zero",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "invalid character in isbn is not treated as zero",
+        "ExpandedName": "invalid character in isbn is not treated as zero",
+        "ExpandedPath": "IsbnVerifierTests.invalid character in isbn is not treated as zero",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "X is only valid as a check digit",
+        "ExpandedName": "X is only valid as a check digit",
+        "ExpandedPath": "IsbnVerifierTests.X is only valid as a check digit",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "only one check digit is allowed",
+        "ExpandedName": "only one check digit is allowed",
+        "ExpandedPath": "IsbnVerifierTests.only one check digit is allowed",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "X is not substituted by the value 10",
+        "ExpandedName": "X is not substituted by the value 10",
+        "ExpandedPath": "IsbnVerifierTests.X is not substituted by the value 10",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "valid isbn without separating dashes",
+        "ExpandedName": "valid isbn without separating dashes",
+        "ExpandedPath": "IsbnVerifierTests.valid isbn without separating dashes",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "isbn without separating dashes and X as check digit",
+        "ExpandedName": "isbn without separating dashes and X as check digit",
+        "ExpandedPath": "IsbnVerifierTests.isbn without separating dashes and X as check digit",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "isbn without check digit and dashes",
+        "ExpandedName": "isbn without check digit and dashes",
+        "ExpandedPath": "IsbnVerifierTests.isbn without check digit and dashes",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "too long isbn and no dashes",
+        "ExpandedName": "too long isbn and no dashes",
+        "ExpandedPath": "IsbnVerifierTests.too long isbn and no dashes",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "too short isbn",
+        "ExpandedName": "too short isbn",
+        "ExpandedPath": "IsbnVerifierTests.too short isbn",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "isbn without check digit",
+        "ExpandedName": "isbn without check digit",
+        "ExpandedPath": "IsbnVerifierTests.isbn without check digit",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "check digit of X should not be used for 0",
+        "ExpandedName": "check digit of X should not be used for 0",
+        "ExpandedPath": "IsbnVerifierTests.check digit of X should not be used for 0",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "empty isbn",
+        "ExpandedName": "empty isbn",
+        "ExpandedPath": "IsbnVerifierTests.empty isbn",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "input is 9 characters",
+        "ExpandedName": "input is 9 characters",
+        "ExpandedPath": "IsbnVerifierTests.input is 9 characters",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "invalid characters are not ignored after checking length",
+        "ExpandedName": "invalid characters are not ignored after checking length",
+        "ExpandedPath": "IsbnVerifierTests.invalid characters are not ignored after checking length",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "invalid characters are not ignored before checking length",
+        "ExpandedName": "invalid characters are not ignored before checking length",
+        "ExpandedPath": "IsbnVerifierTests.invalid characters are not ignored before checking length",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "input is too long but contains a valid isbn",
+        "ExpandedName": "input is too long but contains a valid isbn",
+        "ExpandedPath": "IsbnVerifierTests.input is too long but contains a valid isbn",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "learner_stub": {
+    "stub_path": "exercises/practice/isbn-verifier/IsbnVerifier.ps1",
+    "stub_sha256": "aa8a546c408ec05b656972ac8764fe840ccbd0a1cadd0dfac262ae5cdd58f3cf",
+    "unsolved": true,
+    "isolated_stub_run_error": "Pester reported 21 failed test(s): ['valid isbn', 'invalid isbn check digit', 'valid isbn with a check digit of 10', 'check digit is a character other than X', 'invalid check digit in isbn is not treated as zero', 'invalid character in isbn is not treated as zero', 'X is only valid as a check digit', 'only one check digit is allowed', 'X is not substituted by the value 10', 'valid isbn without separating dashes', 'isbn without separating dashes and X as check digit', 'isbn without check digit and dashes', 'too long isbn and no dashes', 'too short isbn', 'isbn without check digit', 'check digit of X should not be used for 0', 'empty isbn', 'input is 9 characters', 'invalid characters are not ignored after checking length', 'invalid characters are not ignored before checking length', 'input is too long but contains a valid isbn']"
+  },
+  "negative_self_tests": [
+    {
+      "mode": "zero_test_run",
+      "caught": true,
+      "message": "Zero tests were executed (TotalCount == 0)."
+    },
+    {
+      "mode": "nonzero_child_exit",
+      "caught": true,
+      "message": "pwsh exited with non-zero code 2."
+    },
+    {
+      "mode": "assertion_failure",
+      "caught": true,
+      "message": "Pester reported 4 failed test(s): ['valid isbn', 'valid isbn with a check digit of 10', 'valid isbn without separating dashes', 'isbn without separating dashes and X as check digit']"
+    }
+  ],
+  "working_tree_unchanged": true
+}
