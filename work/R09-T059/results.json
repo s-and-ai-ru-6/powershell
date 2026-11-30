@@ -1,0 +1,277 @@
+{
+  "task": "R09-T059",
+  "timestamp_utc": "2026-11-30T12:17:21.552158+00:00",
+  "tool_versions": {
+    "python": "3.9.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "pwsh": "7.7.0",
+    "pester": "6.2.0"
+  },
+  "config": {
+    "authors": [
+      "glaxxie"
+    ],
+    "files": {
+      "solution": [
+        "Alphametics.ps1"
+      ],
+      "test": [
+        "Alphametics.tests.ps1"
+      ],
+      "example": [
+        ".meta/Alphametics.example.ps1"
+      ]
+    },
+    "test_runner": false,
+    "blurb": "Given an alphametics puzzle, find the correct solution."
+  },
+  "stub_verification": {
+    "path": "exercises/practice/alphametics/Alphametics.ps1",
+    "sha256": "4bcde29b5cb2d16a8d67a188bce23f00c18a7b63dd49ed4407645aef9f3509e7",
+    "is_unsolved_stub": true
+  },
+  "named_cases_checked": [
+    "Alphametics test cases.puzzle with three letters",
+    "Alphametics test cases.solution must have unique value for each letter"
+  ],
+  "named_case_results": {
+    "Alphametics test cases.puzzle with three letters": "Passed",
+    "Alphametics test cases.solution must have unique value for each letter": "Passed"
+  },
+  "learner_hashes_before": {
+    ".docs/instructions.md": "8f798632934cfd35d9e2f36b9e66cae5ffa23279a09ddc61974f64e88180c4de",
+    ".meta/Alphametics.example.ps1": "be534172145528589b53dcb94c35c952c4d598485311a6e420eb3c201b09e4af",
+    ".meta/config.json": "bd19d642a58f0b77cbbb19ac8b861f3878c3f15b2463da3010b20ea198fd0d92",
+    ".meta/tests.toml": "4d453f9047a71c714516b49a04b21fb3e66d84de9e627e71397845dd2571b41a",
+    "Alphametics.ps1": "4bcde29b5cb2d16a8d67a188bce23f00c18a7b63dd49ed4407645aef9f3509e7",
+    "Alphametics.tests.ps1": "9588d55a7289268c9d5aeca4dfdd4a17e262b1489c447af805af3d1ca7a9e848"
+  },
+  "learner_hashes_after": {
+    ".docs/instructions.md": "8f798632934cfd35d9e2f36b9e66cae5ffa23279a09ddc61974f64e88180c4de",
+    ".meta/Alphametics.example.ps1": "be534172145528589b53dcb94c35c952c4d598485311a6e420eb3c201b09e4af",
+    ".meta/config.json": "bd19d642a58f0b77cbbb19ac8b861f3878c3f15b2463da3010b20ea198fd0d92",
+    ".meta/tests.toml": "4d453f9047a71c714516b49a04b21fb3e66d84de9e627e71397845dd2571b41a",
+    "Alphametics.ps1": "4bcde29b5cb2d16a8d67a188bce23f00c18a7b63dd49ed4407645aef9f3509e7",
+    "Alphametics.tests.ps1": "9588d55a7289268c9d5aeca4dfdd4a17e262b1489c447af805af3d1ca7a9e848"
+  },
+  "runs": {
+    "real_reference": {
+      "name": "real_reference",
+      "passed": true,
+      "exit_code": 0,
+      "child_exit_code": 0,
+      "total_count": 10,
+      "executed_count": 9,
+      "passed_count": 9,
+      "failed_count": 0,
+      "skipped_count": 1,
+      "not_run_count": 0,
+      "temp_dir_cleaned": true,
+      "hashes_unchanged": true,
+      "error": null,
+      "tests": [
+        {
+          "FullName": "Alphametics test cases.puzzle with three letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.solution must have unique value for each letter",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.leading zero solution is invalid",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with two digits final carry",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with four letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with six letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with seven letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with eight letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters",
+          "Result": "Passed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters and 199 addends",
+          "Result": "Skipped",
+          "Skipped": true
+        }
+      ],
+      "stdout_tail": "Pester v6.2.0\n\nRunning tests from 1 files.\n\nRunning tests from '/private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_b4ydfarw/alphametics/Alphametics.tests.ps1'\nDescribing Alphametics test cases\n  [+] puzzle with three letters 107ms\n  [+] solution must have unique value for each letter 6ms\n  [+] leading zero solution is invalid 3ms\n  [+] puzzle with two digits final carry 10ms\n  [+] puzzle with four letters 28ms\n  [+] puzzle with six letters 19ms\n  [+] puzzle with seven letters 47ms\n  [+] puzzle with eight letters 489ms\n  [+] puzzle with ten letters 2.94s\n  [!] puzzle with ten letters and 199 addends 1ms\nTests completed in 3.82s\nTests Passed: 9, Failed: 0, Skipped: 1, Inconclusive: 0, NotRun: 0\nPESTER_SUMMARY_JSON::{\"TotalCount\":10,\"ExecutedCount\":9,\"PassedCount\":9,\"FailedCount\":0,\"SkippedCount\":1,\"NotRunCount\":0,\"Tests\":[{\"FullName\":\"Alphametics test cases.puzzle with three letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.solution must have unique value for each letter\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.leading zero solution is invalid\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with two digits final carry\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with four letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with six letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with seven letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with eight letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters\",\"Result\":\"Passed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters and 199 addends\",\"Result\":\"Skipped\",\"Skipped\":true}]}",
+      "stderr_tail": ""
+    },
+    "deliberate_failure": {
+      "name": "deliberate_failure",
+      "passed": false,
+      "exit_code": 1,
+      "child_exit_code": 1,
+      "total_count": 10,
+      "executed_count": 9,
+      "passed_count": 0,
+      "failed_count": 9,
+      "skipped_count": 1,
+      "not_run_count": 0,
+      "temp_dir_cleaned": true,
+      "hashes_unchanged": true,
+      "error": "Child process exited with code 1",
+      "tests": [
+        {
+          "FullName": "Alphametics test cases.puzzle with three letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.solution must have unique value for each letter",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.leading zero solution is invalid",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with two digits final carry",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with four letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with six letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with seven letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with eight letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters",
+          "Result": "Failed",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters and 199 addends",
+          "Result": "Skipped",
+          "Skipped": true
+        }
+      ],
+      "stdout_tail": "   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:35\n  [-] puzzle with four letters 2ms\n   Expected 9, but got 99.\n   at $got.Keys | ForEach-Object {$got[$_] | Should -Be $want[$_]}, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:47\n   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:47\n  [-] puzzle with six letters 3ms\n   Expected 0, but got 99.\n   at $got.Keys | ForEach-Object {$got[$_] | Should -Be $want[$_]}, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:61\n   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:61\n  [-] puzzle with seven letters 2ms\n   Expected $null, but got 99.\n   at $got.Keys | ForEach-Object {$got[$_] | Should -Be $want[$_]}, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:76\n   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:76\n  [-] puzzle with eight letters 6ms\n   Expected $null, but got 99.\n   at $got.Keys | ForEach-Object {$got[$_] | Should -Be $want[$_]}, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:92\n   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:92\n  [-] puzzle with ten letters 7ms\n   Expected 5, but got 99.\n   at $got.Keys | ForEach-Object {$got[$_] | Should -Be $want[$_]}, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:110\n   at <ScriptBlock>, /private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/alphametics_check_7a2qchkt/alphametics/Alphametics.tests.ps1:110\n  [!] puzzle with ten letters and 199 addends 1ms\nTests completed in 275ms\nTests Passed: 0, Failed: 9, Skipped: 1, Inconclusive: 0, NotRun: 0\nPESTER_SUMMARY_JSON::{\"TotalCount\":10,\"ExecutedCount\":9,\"PassedCount\":0,\"FailedCount\":9,\"SkippedCount\":1,\"NotRunCount\":0,\"Tests\":[{\"FullName\":\"Alphametics test cases.puzzle with three letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.solution must have unique value for each letter\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.leading zero solution is invalid\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with two digits final carry\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with four letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with six letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with seven letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with eight letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters\",\"Result\":\"Failed\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters and 199 addends\",\"Result\":\"Skipped\",\"Skipped\":true}]}",
+      "stderr_tail": "Write-Error: \nLine |\n  27 |      Write-Error \"Pester reported $($result.FailedCount) failed test(s \u2026\n     |                                     ~~~~~~~~~~~~~~~~~~~\n     | Pester reported 9 failed test(s)."
+    },
+    "zero_test_selection": {
+      "name": "zero_test_selection",
+      "passed": false,
+      "exit_code": 1,
+      "child_exit_code": 1,
+      "total_count": 10,
+      "executed_count": 0,
+      "passed_count": 0,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "not_run_count": 10,
+      "temp_dir_cleaned": true,
+      "hashes_unchanged": true,
+      "error": "Child process exited with code 1",
+      "tests": [
+        {
+          "FullName": "Alphametics test cases.puzzle with three letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.solution must have unique value for each letter",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.leading zero solution is invalid",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with two digits final carry",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with four letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with six letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with seven letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with eight letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters",
+          "Result": "NotRun",
+          "Skipped": false
+        },
+        {
+          "FullName": "Alphametics test cases.puzzle with ten letters and 199 addends",
+          "Result": "NotRun",
+          "Skipped": false
+        }
+      ],
+      "stdout_tail": "Pester v6.2.0\n\nRunning tests from 1 files.\nFilter 'Tag' set to ('NON_EXISTENT_TAG_R09_T059').\nFilters selected 0 tests to run.\nTests completed in 58ms\nTests Passed: 0, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 10\nPESTER_SUMMARY_JSON::{\"TotalCount\":10,\"ExecutedCount\":0,\"PassedCount\":0,\"FailedCount\":0,\"SkippedCount\":0,\"NotRunCount\":10,\"Tests\":[{\"FullName\":\"Alphametics test cases.puzzle with three letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.solution must have unique value for each letter\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.leading zero solution is invalid\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with two digits final carry\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with four letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with six letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with seven letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with eight letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters\",\"Result\":\"NotRun\",\"Skipped\":false},{\"FullName\":\"Alphametics test cases.puzzle with ten letters and 199 addends\",\"Result\":\"NotRun\",\"Skipped\":false}]}",
+      "stderr_tail": "Write-Error: \nLine |\n  23 |  \u2026 or \"Zero tests were executed (TotalCount=$($result.TotalCount), Execu \u2026\n     |                                               ~~~~~~~~~~~~~~~~~~\n     | Zero tests were executed (TotalCount=10, ExecutedCount=0)."
+    }
+  },
+  "assertions": {
+    "stub_is_unsolved": true,
+    "real_reference_passed": true,
+    "real_reference_nonzero_cases": true,
+    "named_cases_passed": true,
+    "deliberate_failure_caught": true,
+    "zero_test_caught": true,
+    "temp_dirs_cleaned": true,
+    "learner_hashes_unchanged": true
+  },
+  "overall_passed": true
+}
