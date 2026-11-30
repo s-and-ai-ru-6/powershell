@@ -1,0 +1,262 @@
+{
+  "task_id": "R09-T037",
+  "timestamp_utc": "2026-11-30T18:47:28.070911+00:00",
+  "resolved_config_paths": {
+    "solution": "LinkedList.ps1",
+    "test": "LinkedList.tests.ps1",
+    "example": ".meta/LinkedList.example.ps1"
+  },
+  "tests_toml_summary": {
+    "total_entries": 19,
+    "enabled_count": 19,
+    "enabled_descriptions": [
+      "pop gets element from the list",
+      "push/pop respectively add/remove at the end of the list",
+      "shift gets an element from the list",
+      "shift gets first element from the list",
+      "unshift adds element at start of the list",
+      "pop, push, shift, and unshift can be used in any order",
+      "count an empty list",
+      "count a list with items",
+      "count is correct after mutation",
+      "popping to empty doesn't break the list",
+      "shifting to empty doesn't break the list",
+      "deletes the only element",
+      "deletes the element with the specified value from the list",
+      "deletes the element with the specified value from the list, re-assigns tail",
+      "deletes the element with the specified value from the list, re-assigns head",
+      "deletes the first of two elements",
+      "deletes the second of two elements",
+      "delete does not modify the list if the element is not found",
+      "deletes only the first occurrence"
+    ]
+  },
+  "named_anchors": [
+    "LinkedList test cases",
+    "pop gets element from the list",
+    "push/pop respectively add/remove at the end of the list"
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "reference_pester": {
+    "TotalCount": 24,
+    "PassedCount": 24,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "pop gets element from the list",
+        "ExpandedName": "pop gets element from the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.pop gets element from the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "push/pop respectively add/remove at the end of the list",
+        "ExpandedName": "push/pop respectively add/remove at the end of the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.push/pop respectively add/remove at the end of the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "shift gets an element from the list",
+        "ExpandedName": "shift gets an element from the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.shift gets an element from the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "shift gets first element from the list",
+        "ExpandedName": "shift gets first element from the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.shift gets first element from the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "unshift adds element at start of the list",
+        "ExpandedName": "unshift adds element at start of the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.unshift adds element at start of the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "pop, push, shift, and unshift can be used in any order",
+        "ExpandedName": "pop, push, shift, and unshift can be used in any order",
+        "ExpandedPath": "LinkedList test cases.Valid operation.pop, push, shift, and unshift can be used in any order",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "count an empty list",
+        "ExpandedName": "count an empty list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.count an empty list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "count a list with items",
+        "ExpandedName": "count a list with items",
+        "ExpandedPath": "LinkedList test cases.Valid operation.count a list with items",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "count is correct after mutation",
+        "ExpandedName": "count is correct after mutation",
+        "ExpandedPath": "LinkedList test cases.Valid operation.count is correct after mutation",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "popping to empty doesn't break the list",
+        "ExpandedName": "popping to empty doesn't break the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.popping to empty doesn't break the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "shifting to empty doesn't break the list",
+        "ExpandedName": "shifting to empty doesn't break the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.shifting to empty doesn't break the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the only element",
+        "ExpandedName": "deletes the only element",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the only element",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the element with the specified value from the list",
+        "ExpandedName": "deletes the element with the specified value from the list",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the element with the specified value from the list",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the element with the specified value from the list, re-assigns tail",
+        "ExpandedName": "deletes the element with the specified value from the list, re-assigns tail",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the element with the specified value from the list, re-assigns tail",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the element with the specified value from the list, re-assigns head",
+        "ExpandedName": "deletes the element with the specified value from the list, re-assigns head",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the element with the specified value from the list, re-assigns head",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the first of two elements",
+        "ExpandedName": "deletes the first of two elements",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the first of two elements",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes the second of two elements",
+        "ExpandedName": "deletes the second of two elements",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes the second of two elements",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "delete does not modify the list if the element is not found",
+        "ExpandedName": "delete does not modify the list if the element is not found",
+        "ExpandedPath": "LinkedList test cases.Valid operation.delete does not modify the list if the element is not found",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "deletes only the first occurrence",
+        "ExpandedName": "deletes only the first occurrence",
+        "ExpandedPath": "LinkedList test cases.Valid operation.deletes only the first occurrence",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "pop empty list raise error",
+        "ExpandedName": "pop empty list raise error",
+        "ExpandedPath": "LinkedList test cases.invalid operation.pop empty list raise error",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "can return with pop and then raise error if empty",
+        "ExpandedName": "can return with pop and then raise error if empty",
+        "ExpandedPath": "LinkedList test cases.invalid operation.can return with pop and then raise error if empty",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "shift empty list raise error",
+        "ExpandedName": "shift empty list raise error",
+        "ExpandedPath": "LinkedList test cases.invalid operation.shift empty list raise error",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "can return with shift and then raise error if empty",
+        "ExpandedName": "can return with shift and then raise error if empty",
+        "ExpandedPath": "LinkedList test cases.invalid operation.can return with shift and then raise error if empty",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "delete empty list raise error",
+        "ExpandedName": "delete empty list raise error",
+        "ExpandedPath": "LinkedList test cases.invalid operation.delete empty list raise error",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "micro_examples": [
+    {
+      "index": 1,
+      "expected": "7",
+      "actual": "7",
+      "passed": true
+    },
+    {
+      "index": 2,
+      "expected": "True",
+      "actual": "True",
+      "passed": true
+    }
+  ],
+  "learner_stub": {
+    "stub_path": "exercises/practice/linked-list/LinkedList.ps1",
+    "stub_sha256": "e7f1d8369baac11e2455c59a0eaef9c20a516d826c3465547ce591d01d08b490",
+    "unsolved": true,
+    "isolated_stub_run_error": "Pester reported 24 failed test(s): ['pop gets element from the list', 'push/pop respectively add/remove at the end of the list', 'shift gets an element from the list', 'shift gets first element from the list', 'unshift adds element at start of the list', 'pop, push, shift, and unshift can be used in any order', 'count an empty list', 'count a list with items', 'count is correct after mutation', \"popping to empty doesn't break the list\", \"shifting to empty doesn't break the list\", 'deletes the only element', 'deletes the element with the specified value from the list', 'deletes the element with the specified value from the list, re-assigns tail', 'deletes the element with the specified value from the list, re-assigns head', 'deletes the first of two elements', 'deletes the second of two elements', 'delete does not modify the list if the element is not found', 'deletes only the first occurrence', 'pop empty list raise error', 'can return with pop and then raise error if empty', 'shift empty list raise error', 'can return with shift and then raise error if empty', 'delete empty list raise error']"
+  },
+  "negative_self_tests": [
+    {
+      "mode": "zero_test_run",
+      "caught": true,
+      "message": "Zero tests were executed (TotalCount == 0)."
+    },
+    {
+      "mode": "nonzero_child_exit",
+      "caught": true,
+      "message": "pwsh exited with non-zero code 2."
+    },
+    {
+      "mode": "assertion_failure",
+      "caught": true,
+      "message": "Pester reported 22 failed test(s): ['pop gets element from the list', 'push/pop respectively add/remove at the end of the list', 'shift gets an element from the list', 'shift gets first element from the list', 'unshift adds element at start of the list', 'pop, push, shift, and unshift can be used in any order', 'count a list with items', 'count is correct after mutation', \"popping to empty doesn't break the list\", \"shifting to empty doesn't break the list\", 'deletes the element with the specified value from the list', 'deletes the element with the specified value from the list, re-assigns tail', 'deletes the element with the specified value from the list, re-assigns head', 'deletes the first of two elements', 'deletes the second of two elements', 'delete does not modify the list if the element is not found', 'deletes only the first occurrence', 'pop empty list raise error', 'can return with pop and then raise error if empty', 'shift empty list raise error', 'can return with shift and then raise error if empty', 'delete empty list raise error']"
+    }
+  ],
+  "working_tree_unchanged": true
+}
