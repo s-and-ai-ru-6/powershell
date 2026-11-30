@@ -1,0 +1,165 @@
+{
+  "task": "R09-T032",
+  "exercise": "minesweeper",
+  "status": "PASS",
+  "toolVersions": {
+    "python": "3.15.2",
+    "pwsh": "7.7.0",
+    "pester": "6.2.0"
+  },
+  "metadata": {
+    "config": "exercises/practice/minesweeper/.meta/config.json",
+    "solution": "Minesweeper.ps1",
+    "test": "Minesweeper.tests.ps1",
+    "example": ".meta/Minesweeper.example.ps1",
+    "learnerStubUnsolved": true,
+    "learnerStubHash": "4928a08abeebe2034cc6c573841ce44e2e9191580c8be89009242d71f61fff7c"
+  },
+  "pesterReferenceRun": {
+    "totalCount": 14,
+    "passedCount": 14,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "anchorCases": {
+      "describe": "Minesweeper test cases",
+      "noRows": true,
+      "noColumns": true
+    },
+    "tests": [
+      {
+        "name": "Minesweeper test cases.no rows",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.no columns",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.no mines",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.minefield with only mines",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.mine surrounded by spaces",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.space surrounded by mines",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.horizontal line",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.horizontal line, mines at edges",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.vertical line",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.vertical line, mines at edges",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.cross",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.large minefield",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.annotate 9",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Minesweeper test cases.Invalid character in minefield",
+        "result": "Passed",
+        "passed": true
+      }
+    ]
+  },
+  "regenerationCheck": {
+    "status": "PASS",
+    "anchorCases": [
+      "Minesweeper test cases",
+      "no rows",
+      "no columns"
+    ],
+    "canonicalCasesCount": 12,
+    "trackSpecificCasesCount": 2,
+    "totalGeneratedCasesCount": 14,
+    "repoCasesCount": 14,
+    "reproducibilityVerified": true,
+    "timestampNormalizationVerified": true,
+    "noCaseDropped": true,
+    "generatedCases": [
+      "no rows",
+      "no columns",
+      "no mines",
+      "minefield with only mines",
+      "mine surrounded by spaces",
+      "space surrounded by mines",
+      "horizontal line",
+      "horizontal line, mines at edges",
+      "vertical line",
+      "vertical line, mines at edges",
+      "cross",
+      "large minefield",
+      "annotate 9",
+      "Invalid character in minefield"
+    ]
+  },
+  "failureModes": [
+    {
+      "mode": "zero-test-run",
+      "description": "Fails when TotalCount == 0",
+      "passed": true,
+      "exitCode": 101
+    },
+    {
+      "mode": "non-zero-child-exit",
+      "description": "Fails on non-zero child exit code",
+      "passed": true,
+      "exitCode": 42
+    },
+    {
+      "mode": "assertion-failure",
+      "description": "Fails when FailedCount > 0",
+      "passed": true,
+      "exitCode": 102
+    }
+  ],
+  "maintenanceDoc": {
+    "path": "docs/maintenance/minesweeper.md",
+    "verified": true,
+    "matchedSnippets": [
+      "Minesweeper test cases",
+      "no rows",
+      "no columns",
+      "tools/course_checks/r09-t032.py",
+      "Invoke-Pester",
+      "0c5ec4bd-dea7-4138-8651-1203e1cb9f44",
+      "650ac4c0-ad6b-4b41-acde-e4ea5852c3b8"
+    ]
+  }
+}
