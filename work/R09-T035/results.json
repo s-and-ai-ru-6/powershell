@@ -1,0 +1,225 @@
+{
+  "task_id": "R09-T035",
+  "timestamp_utc": "2026-11-30T18:39:49.659965+00:00",
+  "resolved_config_paths": {
+    "solution": "DotDsl.ps1",
+    "test": "DotDsl.tests.ps1",
+    "example": ".meta/DotDsl.example.ps1"
+  },
+  "tests_toml_present": false,
+  "discovered_test_cases": [
+    "empty graph",
+    "graph with one node",
+    "graph with one node with keywords",
+    "graph with one edge",
+    "graph with one edge with attribute",
+    "graph with one attribute",
+    "graph with attributes",
+    "unknown item in graph throw error"
+  ],
+  "named_anchors": [
+    "DotDsl test cases",
+    "empty graph",
+    "graph with one node"
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "reference_pester": {
+    "TotalCount": 8,
+    "PassedCount": 8,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "empty graph",
+        "ExpandedName": "empty graph",
+        "ExpandedPath": "DotDsl test cases.empty graph",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with one node",
+        "ExpandedName": "graph with one node",
+        "ExpandedPath": "DotDsl test cases.graph with one node",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with one node with keywords",
+        "ExpandedName": "graph with one node with keywords",
+        "ExpandedPath": "DotDsl test cases.graph with one node with keywords",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with one edge",
+        "ExpandedName": "graph with one edge",
+        "ExpandedPath": "DotDsl test cases.graph with one edge",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with one edge with attribute",
+        "ExpandedName": "graph with one edge with attribute",
+        "ExpandedPath": "DotDsl test cases.graph with one edge with attribute",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with one attribute",
+        "ExpandedName": "graph with one attribute",
+        "ExpandedPath": "DotDsl test cases.graph with one attribute",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "graph with attributes",
+        "ExpandedName": "graph with attributes",
+        "ExpandedPath": "DotDsl test cases.graph with attributes",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "unknown item in graph throw error",
+        "ExpandedName": "unknown item in graph throw error",
+        "ExpandedPath": "DotDsl test cases.unknown item in graph throw error",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "learner_stub": {
+    "stub_path": "exercises/practice/dot-dsl/DotDsl.ps1",
+    "stub_sha256": "4b42a0596d2e38d74363e50423e4e557058a741baadbc90fcc7807a702999d44",
+    "unsolved": true,
+    "isolated_stub_run_error": "Pester reported 8 failed test(s): ['empty graph', 'graph with one node', 'graph with one node with keywords', 'graph with one edge', 'graph with one edge with attribute', 'graph with one attribute', 'graph with attributes', 'unknown item in graph throw error']"
+  },
+  "startup_timing_ms": {
+    "repetitions": 5,
+    "samples_ms": [
+      71.892,
+      72.567,
+      69.492,
+      70.078,
+      70.052
+    ],
+    "median_ms": 70.078,
+    "min_ms": 69.492,
+    "max_ms": 72.567
+  },
+  "compile_timing_ms": {
+    "repetitions": 5,
+    "samples_ms": [
+      4.63,
+      3.055,
+      3.021,
+      3.054,
+      2.949
+    ],
+    "median_ms": 3.054,
+    "min_ms": 2.949,
+    "max_ms": 4.63
+  },
+  "domain_scaling": [
+    {
+      "total_items": 100,
+      "expected_nodes": 60,
+      "expected_edges": 30,
+      "expected_attrs": 10,
+      "switch_predicate_checks": 150,
+      "array_reallocations": 100,
+      "prior_element_copies": 2250,
+      "actual_nodes": 60,
+      "actual_edges": 30,
+      "actual_attrs": 10,
+      "repetitions": 7,
+      "samples_ms": [
+        0.886,
+        0.703,
+        0.673,
+        0.695,
+        0.661,
+        0.656,
+        0.646
+      ],
+      "median_ms": 0.673,
+      "min_ms": 0.646,
+      "max_ms": 0.886
+    },
+    {
+      "total_items": 400,
+      "expected_nodes": 240,
+      "expected_edges": 120,
+      "expected_attrs": 40,
+      "switch_predicate_checks": 600,
+      "array_reallocations": 400,
+      "prior_element_copies": 36600,
+      "actual_nodes": 240,
+      "actual_edges": 120,
+      "actual_attrs": 40,
+      "repetitions": 7,
+      "samples_ms": [
+        6.183,
+        5.134,
+        5.55,
+        5.103,
+        5.463,
+        5.547,
+        5.071
+      ],
+      "median_ms": 5.463,
+      "min_ms": 5.071,
+      "max_ms": 6.183
+    },
+    {
+      "total_items": 1600,
+      "expected_nodes": 960,
+      "expected_edges": 480,
+      "expected_attrs": 160,
+      "switch_predicate_checks": 2400,
+      "array_reallocations": 1600,
+      "prior_element_copies": 588000,
+      "actual_nodes": 960,
+      "actual_edges": 480,
+      "actual_attrs": 160,
+      "repetitions": 7,
+      "samples_ms": [
+        63.858,
+        64.153,
+        81.009,
+        101.743,
+        102.363,
+        27.936,
+        20.784
+      ],
+      "median_ms": 64.153,
+      "min_ms": 20.784,
+      "max_ms": 102.363
+    }
+  ],
+  "negative_self_tests": [
+    {
+      "mode": "zero_test_run",
+      "caught": true,
+      "message": "Zero tests were executed (TotalCount == 0)."
+    },
+    {
+      "mode": "nonzero_child_exit",
+      "caught": true,
+      "message": "pwsh exited with non-zero code 2."
+    },
+    {
+      "mode": "assertion_failure",
+      "caught": true,
+      "message": "Pester reported 7 failed test(s): ['graph with one node', 'graph with one node with keywords', 'graph with one edge', 'graph with one edge with attribute', 'graph with one attribute', 'graph with attributes', 'unknown item in graph throw error']"
+    }
+  ],
+  "working_tree_unchanged": true
+}
