@@ -75,6 +75,10 @@ Class Attr {
     }
 }
 
+# Invariant: Graph partitions each input item into typed Node[], Edge[], or Attr[] arrays in order
+# (throwing on any other type). Because += reallocates fixed-size .NET arrays per append,
+# constructing a graph with (n, e, a) items performs n(n-1)/2 + e(e-1)/2 + a(a-1)/2 prior-element
+# copies: Theta(n^2 + e^2 + a^2) = O(N^2) worst-case time for N = n + e + a items, with O(N) switch checks.
 Class Graph {
     [Node[]] $Nodes
     [Edge[]] $Edges
