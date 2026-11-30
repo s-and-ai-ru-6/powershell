@@ -1,0 +1,469 @@
+{
+  "task_id": "R09-T034",
+  "timestamp_utc": "2026-11-30T18:33:51.362417+00:00",
+  "baseline_ref": "main",
+  "resolved_config_paths": {
+    "solution": "FlattenArray.ps1",
+    "test": "FlattenArray.tests.ps1",
+    "example": ".meta/FlattenArray.example.ps1"
+  },
+  "tests_toml_summary": {
+    "total_entries": 15,
+    "enabled_count": 11,
+    "excluded_count": 4,
+    "enabled_descriptions": [
+      "empty",
+      "no nesting",
+      "flattens a nested array",
+      "flattens array with just integers present",
+      "5 level nesting",
+      "6 level nesting",
+      "null values are omitted from the final result",
+      "consecutive null values at the front of the array are omitted from the final result",
+      "consecutive null values in the middle of the array are omitted from the final result",
+      "6 level nested array with null values",
+      "all values in nested array are null"
+    ],
+    "excluded_descriptions": [
+      "consecutive null values at the front of the list are omitted from the final result",
+      "consecutive null values in the middle of the list are omitted from the final result",
+      "6 level nest list with null values",
+      "all values in nested list are null"
+    ]
+  },
+  "named_anchors": [
+    "flatten array test cases",
+    "empty",
+    "no nesting"
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "refactored_pester": {
+    "TotalCount": 11,
+    "PassedCount": 11,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "empty",
+        "ExpandedName": "empty",
+        "ExpandedPath": "flatten array test cases.empty",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "no nesting",
+        "ExpandedName": "no nesting",
+        "ExpandedPath": "flatten array test cases.no nesting",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "flattens a nested array",
+        "ExpandedName": "flattens a nested array",
+        "ExpandedPath": "flatten array test cases.flattens a nested array",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "flattens array with just integers present",
+        "ExpandedName": "flattens array with just integers present",
+        "ExpandedPath": "flatten array test cases.flattens array with just integers present",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "5 level nesting",
+        "ExpandedName": "5 level nesting",
+        "ExpandedPath": "flatten array test cases.5 level nesting",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "6 level nesting",
+        "ExpandedName": "6 level nesting",
+        "ExpandedPath": "flatten array test cases.6 level nesting",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "null values are omitted from the final result",
+        "ExpandedName": "null values are omitted from the final result",
+        "ExpandedPath": "flatten array test cases.null values are omitted from the final result",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "consecutive null values at the front of the array are omitted from the final result",
+        "ExpandedName": "consecutive null values at the front of the array are omitted from the final result",
+        "ExpandedPath": "flatten array test cases.consecutive null values at the front of the array are omitted from the final result",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "consecutive null values in the middle of the array are omitted from the final result",
+        "ExpandedName": "consecutive null values in the middle of the array are omitted from the final result",
+        "ExpandedPath": "flatten array test cases.consecutive null values in the middle of the array are omitted from the final result",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "6 level nest array with null values",
+        "ExpandedName": "6 level nest array with null values",
+        "ExpandedPath": "flatten array test cases.6 level nest array with null values",
+        "Result": "Passed",
+        "Passed": true
+      },
+      {
+        "Name": "all values in nested array are null",
+        "ExpandedName": "all values in nested array are null",
+        "ExpandedPath": "flatten array test cases.all values in nested array are null",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "baseline_pester_counts": {
+    "TotalCount": 11,
+    "PassedCount": 11,
+    "FailedCount": 0
+  },
+  "api_before": {
+    "Name": "Invoke-FlattenArray",
+    "CommandType": "Function",
+    "Parameters": {
+      "Array": "System.Object[]",
+      "Debug": "System.Management.Automation.SwitchParameter",
+      "ErrorAction": "System.Management.Automation.ActionPreference",
+      "ErrorVariable": "System.String",
+      "InformationAction": "System.Management.Automation.ActionPreference",
+      "InformationVariable": "System.String",
+      "OutBuffer": "System.Int32",
+      "OutVariable": "System.String",
+      "PipelineVariable": "System.String",
+      "ProgressAction": "System.Management.Automation.ActionPreference",
+      "Verbose": "System.Management.Automation.SwitchParameter",
+      "WarningAction": "System.Management.Automation.ActionPreference",
+      "WarningVariable": "System.String"
+    }
+  },
+  "api_after": {
+    "Name": "Invoke-FlattenArray",
+    "CommandType": "Function",
+    "Parameters": {
+      "Array": "System.Object[]",
+      "Debug": "System.Management.Automation.SwitchParameter",
+      "ErrorAction": "System.Management.Automation.ActionPreference",
+      "ErrorVariable": "System.String",
+      "InformationAction": "System.Management.Automation.ActionPreference",
+      "InformationVariable": "System.String",
+      "OutBuffer": "System.Int32",
+      "OutVariable": "System.String",
+      "PipelineVariable": "System.String",
+      "ProgressAction": "System.Management.Automation.ActionPreference",
+      "Verbose": "System.Management.Automation.SwitchParameter",
+      "WarningAction": "System.Management.Automation.ActionPreference",
+      "WarningVariable": "System.String"
+    }
+  },
+  "api_match": true,
+  "before_after_match": true,
+  "case_comparisons": [
+    {
+      "name": "empty",
+      "input": "[]",
+      "ps_input": "@()",
+      "expected": [],
+      "actual_before": [],
+      "actual_after": [],
+      "clr_type_before": "<null/AutomationNull>",
+      "clr_type_after": "<null/AutomationNull>",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "no nesting",
+      "input": "[1, 2, 3]",
+      "ps_input": "@(1, 2, 3)",
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "actual_before": [
+        1,
+        2,
+        3
+      ],
+      "actual_after": [
+        1,
+        2,
+        3
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "flattens a nested array",
+      "input": "[[[]]]",
+      "ps_input": "@(@(@()))",
+      "expected": [],
+      "actual_before": [],
+      "actual_after": [],
+      "clr_type_before": "<null/AutomationNull>",
+      "clr_type_after": "<null/AutomationNull>",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "flattens array with just integers present",
+      "input": "[1, [2, 3, 4, 5, 6, 7], 8]",
+      "ps_input": "@(1, @(2, 3, 4, 5, 6, 7), 8)",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "5 level nesting",
+      "input": "[0, 2, [[2, 3], 8, 100, 4, [[[50]]]], -2]",
+      "ps_input": "@(0, 2, @(@(2, 3), 8, 100, 4, @(@(@(50)))), -2)",
+      "expected": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        4,
+        50,
+        -2
+      ],
+      "actual_before": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        4,
+        50,
+        -2
+      ],
+      "actual_after": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        4,
+        50,
+        -2
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "6 level nesting",
+      "input": "[1, [2, 3, 4, 5, 6, 7], 8]",
+      "ps_input": "@(1, @(2, 3, 4, 5, 6, 7), 8)",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "null values are omitted from the final result",
+      "input": "[1, 2, null]",
+      "ps_input": "@(1, 2, $null)",
+      "expected": [
+        1,
+        2
+      ],
+      "actual_before": [
+        1,
+        2
+      ],
+      "actual_after": [
+        1,
+        2
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "consecutive null values at the front of the array are omitted from the final result",
+      "input": "[null, null, 5]",
+      "ps_input": "@($null, $null, 5)",
+      "expected": [
+        5
+      ],
+      "actual_before": [
+        5
+      ],
+      "actual_after": [
+        5
+      ],
+      "clr_type_before": "System.Int32",
+      "clr_type_after": "System.Int32",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "consecutive null values in the middle of the array are omitted from the final result",
+      "input": "[1, null, null, 4]",
+      "ps_input": "@(1, $null, $null, 4)",
+      "expected": [
+        1,
+        4
+      ],
+      "actual_before": [
+        1,
+        4
+      ],
+      "actual_after": [
+        1,
+        4
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "6 level nest array with null values",
+      "input": "[0, 2, [[2, 3], 8, [[100]], null, [[null]]], -2]",
+      "ps_input": "@(0, 2, @(@(2, 3), 8, @(@(100)), $null, @(@($null))), -2)",
+      "expected": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        -2
+      ],
+      "actual_before": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        -2
+      ],
+      "actual_after": [
+        0,
+        2,
+        2,
+        3,
+        8,
+        100,
+        -2
+      ],
+      "clr_type_before": "System.Object[]",
+      "clr_type_after": "System.Object[]",
+      "pester_result": "Passed"
+    },
+    {
+      "name": "all values in nested array are null",
+      "input": "[null, [[[null]]], null, null, [[null, null], null], null]",
+      "ps_input": "@($null, @(@(@($null))), $null, $null, @(@($null, $null), $null), $null)",
+      "expected": [],
+      "actual_before": [],
+      "actual_after": [],
+      "clr_type_before": "<null/AutomationNull>",
+      "clr_type_after": "<null/AutomationNull>",
+      "pester_result": "Passed"
+    }
+  ],
+  "learner_stub": {
+    "stub_path": "exercises/practice/flatten-array/FlattenArray.ps1",
+    "stub_sha256": "e98e7880e45821e761a8b543161444218a310176a345de95d0587c3d30c24db6",
+    "unsolved": true,
+    "isolated_stub_run_error": "Pester reported 11 failed test(s): ['empty', 'no nesting', 'flattens a nested array', 'flattens array with just integers present', '5 level nesting', '6 level nesting', 'null values are omitted from the final result', 'consecutive null values at the front of the array are omitted from the final result', 'consecutive null values in the middle of the array are omitted from the final result', '6 level nest array with null values', 'all values in nested array are null']"
+  },
+  "negative_self_tests": [
+    {
+      "mode": "zero_test_run",
+      "caught": true,
+      "message": "Zero tests were executed (TotalCount == 0)."
+    },
+    {
+      "mode": "nonzero_child_exit",
+      "caught": true,
+      "message": "pwsh exited with non-zero code 2."
+    },
+    {
+      "mode": "assertion_failure",
+      "caught": true,
+      "message": "Pester reported 11 failed test(s): ['empty', 'no nesting', 'flattens a nested array', 'flattens array with just integers present', '5 level nesting', '6 level nesting', 'null values are omitted from the final result', 'consecutive null values at the front of the array are omitted from the final result', 'consecutive null values in the middle of the array are omitted from the final result', '6 level nest array with null values', 'all values in nested array are null']"
+    }
+  ],
+  "working_tree_unchanged": true
+}
