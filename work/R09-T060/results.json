@@ -1,0 +1,60 @@
+{
+  "task": "R09-T060",
+  "exercise": "all-your-base",
+  "resolved_paths": {
+    "solution": "AllYourBase.ps1",
+    "test": "AllYourBase.tests.ps1",
+    "example": ".meta/AllYourBase.example.ps1"
+  },
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0",
+    "pester": "6.2.0"
+  },
+  "pester_counts": {
+    "TotalCount": 21,
+    "PassedCount": 21,
+    "FailedCount": 0,
+    "SkippedCount": 0
+  },
+  "named_cases": [
+    {
+      "describe": "All your base test cases",
+      "name": "single bit one to decimal",
+      "inputs": {
+        "Digits": [
+          1
+        ],
+        "InputBase": 2,
+        "OutputBase": 10
+      },
+      "expected": [
+        1
+      ],
+      "actual": [
+        1.0
+      ],
+      "passed": true
+    },
+    {
+      "describe": "All your base test cases",
+      "name": "binary to single decimal",
+      "inputs": {
+        "Digits": [
+          1,
+          0,
+          1
+        ],
+        "InputBase": 2,
+        "OutputBase": 10
+      },
+      "expected": [
+        5
+      ],
+      "actual": [
+        5.0
+      ],
+      "passed": true
+    }
+  ]
+}
