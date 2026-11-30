@@ -1,0 +1,98 @@
+{
+  "task_id": "R09-T036",
+  "timestamp_utc": "2026-11-30T18:44:54.014921+00:00",
+  "resolved_config_paths": {
+    "solution": "HelloWorld.ps1",
+    "test": "HelloWorld.tests.ps1",
+    "example": ".meta/HelloWorld.example.ps1"
+  },
+  "tests_toml_summary": {
+    "total_entries": 1,
+    "enabled_count": 1,
+    "enabled_cases": [
+      {
+        "uuid": "af9ffe10-dc13-42d8-a742-e7bdafac449d",
+        "include": true,
+        "description": "Say Hi!"
+      }
+    ]
+  },
+  "named_anchors": [
+    "HelloWorldTest",
+    "Outputs: 'Hello, World!'"
+  ],
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0-rc.1",
+    "pester": "6.2.0",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "os": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "reference_pester": {
+    "TotalCount": 1,
+    "PassedCount": 1,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "Outputs: 'Hello, World!'",
+        "ExpandedName": "Outputs: 'Hello, World!'",
+        "ExpandedPath": "HelloWorldTest.Outputs: 'Hello, World!'",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "alternative_pester": {
+    "TotalCount": 1,
+    "PassedCount": 1,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "NotRunCount": 0,
+    "Result": "Passed",
+    "Tests": [
+      {
+        "Name": "Outputs: 'Hello, World!'",
+        "ExpandedName": "Outputs: 'Hello, World!'",
+        "ExpandedPath": "HelloWorldTest.Outputs: 'Hello, World!'",
+        "Result": "Passed",
+        "Passed": true
+      }
+    ]
+  },
+  "reference_eval": {
+    "output": "Hello, World!",
+    "clr_type": "System.String"
+  },
+  "alternative_eval": {
+    "output": "Hello, World!",
+    "clr_type": "System.String"
+  },
+  "approaches_agree": true,
+  "learner_stub": {
+    "stub_path": "exercises/practice/hello-world/HelloWorld.ps1",
+    "stub_sha256": "28b97e1378a16571016d923fb54ad0664d3778b16c41416d96d6f9347f8bf569",
+    "unsolved": true,
+    "isolated_stub_run_error": "Pester reported 1 failed test(s): [\"Outputs: 'Hello, World!'\"]"
+  },
+  "negative_self_tests": [
+    {
+      "mode": "zero_test_run",
+      "caught": true,
+      "message": "Zero tests were executed (TotalCount == 0)."
+    },
+    {
+      "mode": "nonzero_child_exit",
+      "caught": true,
+      "message": "pwsh exited with non-zero code 2."
+    },
+    {
+      "mode": "assertion_failure",
+      "caught": true,
+      "message": "Pester reported 1 failed test(s): [\"Outputs: 'Hello, World!'\"]"
+    }
+  ],
+  "working_tree_unchanged": true
+}
