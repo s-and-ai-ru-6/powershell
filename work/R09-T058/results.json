@@ -1,0 +1,156 @@
+{
+  "task": "R09-T058",
+  "exercise": "series",
+  "toolVersions": {
+    "python": "3.9.6",
+    "pwsh": "7.7.0",
+    "pester": "6.2.0"
+  },
+  "realMetadata": {
+    "configPath": "exercises/practice/series/.meta/config.json",
+    "filesInput": {
+      "solution": [
+        "Series.ps1"
+      ],
+      "test": [
+        "Series.tests.ps1"
+      ],
+      "example": [
+        ".meta/Series.example.ps1"
+      ]
+    },
+    "resolved": {
+      "solution": [
+        "exercises/practice/series/Series.ps1"
+      ],
+      "test": [
+        "exercises/practice/series/Series.tests.ps1"
+      ],
+      "example": [
+        "exercises/practice/series/.meta/Series.example.ps1"
+      ]
+    },
+    "learnerStubUnsolved": true,
+    "maintenanceDocVerified": true
+  },
+  "invalidMetadataFixtures": [
+    {
+      "fixture": "missing-reference",
+      "input": {
+        "example": [
+          ".meta/Missing.example.ps1"
+        ]
+      },
+      "expected": "MetadataValidationError containing 'Declared file does not exist for files.example'",
+      "actual": "Declared file does not exist for files.example: .meta/Missing.example.ps1 (/private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/series_fixtures_ss4211wv/series/.meta/Missing.example.ps1)",
+      "passed": true
+    },
+    {
+      "fixture": "missing-test",
+      "input": {
+        "test": [
+          "Missing.tests.ps1"
+        ]
+      },
+      "expected": "MetadataValidationError containing 'Declared file does not exist for files.test'",
+      "actual": "Declared file does not exist for files.test: Missing.tests.ps1 (/private/var/folders/vr/0wtl1wxj3lxf9l09w7p4mnrw0000gp/T/series_fixtures_ss4211wv/series/Missing.tests.ps1)",
+      "passed": true
+    },
+    {
+      "fixture": "outside-exercise",
+      "input": {
+        "solution": [
+          "../pangram/Pangram.ps1"
+        ]
+      },
+      "expected": "MetadataValidationError containing \"Parent traversal ('..') rejected in files.solution\"",
+      "actual": "Parent traversal ('..') rejected in files.solution: ../pangram/Pangram.ps1",
+      "passed": true
+    }
+  ],
+  "pesterRun": {
+    "pwshVersion": "7.7.0",
+    "pesterVersion": "6.2.0",
+    "totalCount": 11,
+    "passedCount": 11,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "tests": [
+      {
+        "name": "Test Get-Slices.Passing Tests.slices of one from one",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Passing Tests.slices of one from two",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Passing Tests.slices of two",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Passing Tests.slices of two overlapping",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Passing Tests.slices can include duplicates",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Passing Tests.slices of long series",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Invalid Inputs.slice length is too large",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Invalid Inputs.slice length is way too large",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Invalid Inputs.slice length cannot be zero",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Invalid Inputs.slice length cannot be negative",
+        "result": "Passed",
+        "passed": true
+      },
+      {
+        "name": "Test Get-Slices.Invalid Inputs.empty series is invalid",
+        "result": "Passed",
+        "passed": true
+      }
+    ]
+  },
+  "failureModeSelfChecks": [
+    {
+      "check": "zero-test-run",
+      "expected": "PesterExecutionError (TotalCount == 0)",
+      "actual": "Zero-test run detected: TotalCount == 0",
+      "passed": true
+    },
+    {
+      "check": "non-zero-child-exit",
+      "expected": "PesterExecutionError (non-zero exit code 2)",
+      "actual": "pwsh exited with non-zero code 2.",
+      "passed": true
+    },
+    {
+      "check": "assertion-failure",
+      "expected": "PesterExecutionError (FailedCount > 0)",
+      "actual": "Test assertion failure: FailedCount == 1",
+      "passed": true
+    }
+  ]
+}
