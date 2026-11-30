@@ -18,11 +18,12 @@ Function Invoke-FlattenArray() {
         [System.Object[]]$Array
     )
 
-    $Array | ForEach-Object {
-        if ($_ -is [Array]) {
-            Invoke-FlattenArray $_
-        } elseif ($null -ne $_) {
-            $_
-        } 
+    # Stream non-null scalar values left-to-right; nested arrays recurse and $null/empty inputs emit nothing.
+    foreach ($element in $Array) {
+        if ($element -is [Array]) {
+            Invoke-FlattenArray -Array $element
+        } elseif ($null -ne $element) {
+            $element
+        }
     }
 }
