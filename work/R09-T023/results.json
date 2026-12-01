@@ -1,0 +1,36 @@
+{
+  "task": "R09-T023",
+  "exercise": "exercises/practice/swift-scheduling",
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.5.2",
+    "pester": "6.2.0"
+  },
+  "reference_run": {
+    "TotalCount": 17,
+    "PassedCount": 17,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "FailedTests": [],
+    "PwshVersion": "7.5.2",
+    "PesterVersion": "6.2.0"
+  },
+  "mutant_run": {
+    "TotalCount": 17,
+    "PassedCount": 16,
+    "FailedCount": 1,
+    "SkippedCount": 0,
+    "FailedTests": [
+      "NOW translates to two hours later"
+    ],
+    "PwshVersion": "7.5.2",
+    "PesterVersion": "6.2.0"
+  },
+  "minimal_case": {
+    "InputMeetingStart": "2000-01-01T00:00:00",
+    "InputDescription": "NOW",
+    "Expected": "2000-01-01T02:00:00",
+    "OriginalActual": "2000-01-01T02:00:00",
+    "MutantActual": "2000-01-01T01:00:00"
+  }
+}
