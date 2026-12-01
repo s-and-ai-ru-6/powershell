@@ -1,0 +1,151 @@
+{
+  "task_id": "R09-T050",
+  "exercise": "exercises/practice/knapsack",
+  "tool_versions": {
+    "python3": "3.15.2",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "learner_hashes": {
+    "Knapsack.ps1": {
+      "before": "df645a2a1b74382a73ca59a76d40d2e6c86346ac98d62701c03dd8a51aaa7feb",
+      "after": "df645a2a1b74382a73ca59a76d40d2e6c86346ac98d62701c03dd8a51aaa7feb"
+    },
+    "Knapsack.tests.ps1": {
+      "before": "6f8d4d0d2cb03ce009509c96d8f6fadf9417a307fedcc6eba50ec6cceade0f40",
+      "after": "6f8d4d0d2cb03ce009509c96d8f6fadf9417a307fedcc6eba50ec6cceade0f40"
+    },
+    "unchanged": true
+  },
+  "stub_unsolved": true,
+  "anchors": [
+    "Knapsack test cases",
+    "no items",
+    "one item, too heavy"
+  ],
+  "named_cases_present": true,
+  "decision_table_ok": true,
+  "expected": {
+    "pester_total_count": 7,
+    "pester_failed_count": 0,
+    "decision_table_ok": true,
+    "failure_modes_rejected": true
+  },
+  "actual": {
+    "reference": {
+      "mode": "reference",
+      "child_returncode": 0,
+      "check_exit_code": 0,
+      "total_count": 7,
+      "passed_count": 7,
+      "failed_count": 0,
+      "passed_names": [
+        "no items",
+        "one item, too heavy",
+        "five items (cannot be greedy by weight)",
+        "five items (cannot be greedy by value)",
+        "example knapsack",
+        "8 items",
+        "15 items"
+      ],
+      "failed_names": []
+    },
+    "contract_cases": [
+      {
+        "case": "no items",
+        "max_weight": 100,
+        "item_count": 0,
+        "expected": 0,
+        "actual": 0,
+        "type": "Int32"
+      },
+      {
+        "case": "one item, too heavy",
+        "max_weight": 10,
+        "item_count": 1,
+        "expected": 0,
+        "actual": 0,
+        "type": "Int32"
+      },
+      {
+        "case": "example knapsack",
+        "max_weight": 10,
+        "item_count": 4,
+        "expected": 90,
+        "actual": 90,
+        "type": "Int32"
+      }
+    ],
+    "failure_modes": {
+      "broken_reference": {
+        "mode": "broken-ref",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 7,
+        "passed_count": 0,
+        "failed_count": 7,
+        "passed_names": [],
+        "failed_names": [
+          "no items",
+          "one item, too heavy",
+          "five items (cannot be greedy by weight)",
+          "five items (cannot be greedy by value)",
+          "example knapsack",
+          "8 items",
+          "15 items"
+        ]
+      },
+      "zero_test": {
+        "mode": "zero-test",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 0,
+        "passed_count": 0,
+        "failed_count": 0,
+        "passed_names": [
+          null
+        ],
+        "failed_names": [
+          null
+        ]
+      },
+      "nonzero_exit": {
+        "mode": "nonzero-exit",
+        "child_returncode": 1,
+        "check_exit_code": 1,
+        "total_count": 7,
+        "passed_count": 7,
+        "failed_count": 0,
+        "passed_names": [
+          "no items",
+          "one item, too heavy",
+          "five items (cannot be greedy by weight)",
+          "five items (cannot be greedy by value)",
+          "example knapsack",
+          "8 items",
+          "15 items"
+        ],
+        "failed_names": []
+      },
+      "learner_stub": {
+        "mode": "stub",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 7,
+        "passed_count": 0,
+        "failed_count": 7,
+        "passed_names": [],
+        "failed_names": [
+          "no items",
+          "one item, too heavy",
+          "five items (cannot be greedy by weight)",
+          "five items (cannot be greedy by value)",
+          "example knapsack",
+          "8 items",
+          "15 items"
+        ]
+      }
+    }
+  },
+  "exit_code": 0
+}
