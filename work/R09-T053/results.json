@@ -1,0 +1,177 @@
+{
+  "task_id": "R09-T053",
+  "exercise": "exercises/practice/transpose",
+  "tool_versions": {
+    "python3": "3.15.2",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "mutant_diff": {
+    "file": "exercises/practice/transpose/.meta/Transpose.example.ps1",
+    "original": "for ($row = 0; $row -lt $rows; $row++) {",
+    "mutated": "for ($row = 0; $row -lt ($rows - 1); $row++) {",
+    "rejecting_test_uuid": "a89ce8a3-c940-4703-a688-3ea39412fbcb",
+    "rejecting_test_name": "two characters in a row"
+  },
+  "learner_hashes": {
+    "Transpose.ps1": {
+      "before": "9446f11dfe1c00532ca0be79af274974dde8a8b4b47ccedca6385b3246eb638d",
+      "after": "9446f11dfe1c00532ca0be79af274974dde8a8b4b47ccedca6385b3246eb638d"
+    },
+    "Transpose.tests.ps1": {
+      "before": "fd5eab027ac2560e421580583138f961ea3e3cc361aff76084b832ac33541c9a",
+      "after": "fd5eab027ac2560e421580583138f961ea3e3cc361aff76084b832ac33541c9a"
+    },
+    "unchanged": true
+  },
+  "stub_unsolved": true,
+  "expected": {
+    "reference_exit_code": 0,
+    "reference_total_count": 13,
+    "reference_failed_count": 0,
+    "mutant_rejected_by_two_characters_in_a_row": true,
+    "zero_test_rejected": true,
+    "nonzero_child_exit_rejected": true,
+    "stub_rejected": true,
+    "direct_comparison_ok": true
+  },
+  "actual": {
+    "reference": {
+      "mode": "reference",
+      "child_returncode": 0,
+      "check_exit_code": 0,
+      "total_count": 13,
+      "passed_count": 13,
+      "failed_count": 0,
+      "passed_names": [
+        "empty string",
+        "two characters in a row",
+        "two characters in a column",
+        "simple",
+        "single line",
+        "first line longer than second line",
+        "second line longer than first line",
+        "mixed line length",
+        "square",
+        "rectangle",
+        "triangle",
+        "jagged triangle",
+        "many Text"
+      ],
+      "failed_names": []
+    },
+    "mutant": {
+      "mode": "mutant",
+      "child_returncode": 0,
+      "check_exit_code": 1,
+      "total_count": 13,
+      "passed_count": 1,
+      "failed_count": 12,
+      "passed_names": [
+        "empty string"
+      ],
+      "failed_names": [
+        "two characters in a row",
+        "two characters in a column",
+        "simple",
+        "single line",
+        "first line longer than second line",
+        "second line longer than first line",
+        "mixed line length",
+        "square",
+        "rectangle",
+        "triangle",
+        "jagged triangle",
+        "many Text"
+      ]
+    },
+    "zero_test": {
+      "mode": "zero-test",
+      "child_returncode": 0,
+      "check_exit_code": 1,
+      "total_count": 0,
+      "passed_count": 0,
+      "failed_count": 0,
+      "passed_names": [
+        null
+      ],
+      "failed_names": [
+        null
+      ]
+    },
+    "nonzero_exit": {
+      "mode": "nonzero-exit",
+      "child_returncode": 1,
+      "check_exit_code": 1,
+      "total_count": 13,
+      "passed_count": 13,
+      "failed_count": 0,
+      "passed_names": [
+        "empty string",
+        "two characters in a row",
+        "two characters in a column",
+        "simple",
+        "single line",
+        "first line longer than second line",
+        "second line longer than first line",
+        "mixed line length",
+        "square",
+        "rectangle",
+        "triangle",
+        "jagged triangle",
+        "many Text"
+      ],
+      "failed_names": []
+    },
+    "learner_stub": {
+      "mode": "stub",
+      "child_returncode": 0,
+      "check_exit_code": 1,
+      "total_count": 13,
+      "passed_count": 0,
+      "failed_count": 13,
+      "passed_names": [],
+      "failed_names": [
+        "empty string",
+        "two characters in a row",
+        "two characters in a column",
+        "simple",
+        "single line",
+        "first line longer than second line",
+        "second line longer than first line",
+        "mixed line length",
+        "square",
+        "rectangle",
+        "triangle",
+        "jagged triangle",
+        "many Text"
+      ]
+    },
+    "direct_comparison": [
+      {
+        "name": "empty string",
+        "input": "",
+        "expected": "",
+        "original": "",
+        "mutant": ""
+      },
+      {
+        "name": "smallest single-char input",
+        "input": "A",
+        "expected": "A",
+        "original": "A",
+        "mutant": ""
+      },
+      {
+        "name": "two characters in a row",
+        "input": "A1",
+        "expected": "A\n1",
+        "original": "A\n1",
+        "mutant": "A"
+      }
+    ],
+    "mutant_rejected_by_two_characters_in_a_row": true,
+    "direct_comparison_ok": true
+  },
+  "exit_code": 0
+}
