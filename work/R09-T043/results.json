@@ -1,0 +1,160 @@
+{
+  "task_id": "R09-T043",
+  "exercise": "exercises/practice/error-handling",
+  "tool_versions": {
+    "python3": "3.9.6",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "learner_hashes": {
+    "ErrorHandling.ps1": {
+      "before": "fdf36cf8ebf95ea0b60c2eb66cfee7ae7e7c6d5bef416fb92898d4c80b922541",
+      "after": "fdf36cf8ebf95ea0b60c2eb66cfee7ae7e7c6d5bef416fb92898d4c80b922541"
+    },
+    "ErrorHandling.tests.ps1": {
+      "before": "ae4e755cc21f55c581ee9682c2e772dd10ce8a47cdc87587d51abf44e5bf9c64",
+      "after": "ae4e755cc21f55c581ee9682c2e772dd10ce8a47cdc87587d51abf44e5bf9c64"
+    }
+  },
+  "mutation": {
+    "function": "NonTerminationError",
+    "original": "Write-Error \"Error: This is a non termination error\"",
+    "mutant": "throw \"Error: This is a non termination error\"",
+    "rejecting_test_id": "non terminal error",
+    "smallest_input": "NonTerminationError (0 args) under $ErrorActionPreference = 'SilentlyContinue'"
+  },
+  "diagnostic_comparison": {
+    "original": {
+      "terminated": false,
+      "errorCount": 1,
+      "firstMessage": "Error: This is a non termination error"
+    },
+    "mutant": {
+      "terminated": true,
+      "errorCount": 1,
+      "caughtMessage": "Error: This is a non termination error"
+    }
+  },
+  "original_run": {
+    "executed": true,
+    "returncode": 0,
+    "total_count": 6,
+    "passed_count": 6,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "non terminal error",
+        "expandedPath": "ErrorHandling test cases.non terminal error",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "ValueErrorHandling : valid input",
+        "expandedPath": "ErrorHandling test cases.ValueErrorHandling : valid input",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "ValueErrorHandling : invalid inputs",
+        "expandedPath": "ErrorHandling test cases.ValueErrorHandling : invalid inputs",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "multiple terminal error catch: file not found - with custom error message",
+        "expandedPath": "ErrorHandling test cases.multiple terminal error catch: file not found - with custom error message",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "multiple terminal error catch: file path is too long - defaul error message",
+        "expandedPath": "ErrorHandling test cases.multiple terminal error catch: file path is too long - defaul error message",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "rethrow error",
+        "expandedPath": "ErrorHandling test cases.rethrow error",
+        "result": "Passed",
+        "error": null
+      }
+    ],
+    "stderr": ""
+  },
+  "mutant_run": {
+    "executed": true,
+    "returncode": 1,
+    "total_count": 6,
+    "passed_count": 5,
+    "failed_count": 1,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "non terminal error",
+        "expandedPath": "ErrorHandling test cases.non terminal error",
+        "result": "Failed",
+        "error": "Error: This is a non termination error"
+      },
+      {
+        "name": "ValueErrorHandling : valid input",
+        "expandedPath": "ErrorHandling test cases.ValueErrorHandling : valid input",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "ValueErrorHandling : invalid inputs",
+        "expandedPath": "ErrorHandling test cases.ValueErrorHandling : invalid inputs",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "multiple terminal error catch: file not found - with custom error message",
+        "expandedPath": "ErrorHandling test cases.multiple terminal error catch: file not found - with custom error message",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "multiple terminal error catch: file path is too long - defaul error message",
+        "expandedPath": "ErrorHandling test cases.multiple terminal error catch: file path is too long - defaul error message",
+        "result": "Passed",
+        "error": null
+      },
+      {
+        "name": "rethrow error",
+        "expandedPath": "ErrorHandling test cases.rethrow error",
+        "result": "Passed",
+        "error": null
+      }
+    ],
+    "stderr": ""
+  },
+  "failure_mode_checks": {
+    "learner_stub": {
+      "returncode": 1,
+      "total_count": 6,
+      "failed_count": 6
+    },
+    "zero_test_run": {
+      "returncode": 1,
+      "total_count": 0,
+      "failed_count": 0
+    },
+    "nonzero_child_exit": {
+      "returncode": 1,
+      "total_count": 6,
+      "failed_count": 6
+    }
+  },
+  "assertions": {
+    "stub_unsolved": true,
+    "hashes_unchanged": true,
+    "original_passed_all": true,
+    "mutant_rejected_at_named_case": true,
+    "diagnostic_distinguishes_mutant": true,
+    "stub_fails_tests": true,
+    "zero_test_fails": true,
+    "child_error_fails": true
+  },
+  "exit_code": 0
+}
