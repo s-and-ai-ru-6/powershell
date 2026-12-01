@@ -1,0 +1,654 @@
+{
+  "task_id": "R09-T040",
+  "exercise": "exercises/practice/intergalactic-transmission",
+  "tool_versions": {
+    "python3": "3.9.6",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "expected_enabled_test_count": 26,
+  "contract_scope": "These rows cover the named valid byte-sequence cases only; no extra coercion, ordering, or error behavior is specified for out-of-contract inputs.",
+  "contract_cases": {
+    "emptyMessage": {
+      "input": [],
+      "expected": [],
+      "actual": []
+    },
+    "zeroByte": {
+      "input": [
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ]
+    }
+  },
+  "anchors": [
+    "IntergalacticTransmission test cases",
+    "empty message",
+    "0x00 is transmitted as 0x0000"
+  ],
+  "learner_hashes": {
+    "before": {
+      "solution": "2557da0e412ab5c5f58ac362a3f585c9aa0ff1cf6eec2e9b950fdea6c6d997b3",
+      "test": "e03580141e624cdf28d568c68a0d6190edaa6d669a4b3780e89ef8b7aecc6ef0"
+    },
+    "after": {
+      "solution": "2557da0e412ab5c5f58ac362a3f585c9aa0ff1cf6eec2e9b950fdea6c6d997b3",
+      "test": "e03580141e624cdf28d568c68a0d6190edaa6d669a4b3780e89ef8b7aecc6ef0"
+    },
+    "unchanged": true
+  },
+  "reference_run": {
+    "executed": true,
+    "returncode": 0,
+    "pwsh_version": "7.7.0",
+    "pester_version": "6.2.0",
+    "total_count": 26,
+    "passed_count": 26,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "empty message",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.empty message",
+        "result": "Passed"
+      },
+      {
+        "name": "0x00 is transmitted as 0x0000",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000",
+        "result": "Passed"
+      },
+      {
+        "name": "0x02 is transmitted as 0x0300",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300",
+        "result": "Passed"
+      },
+      {
+        "name": "0x06 is transmitted as 0x0600",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600",
+        "result": "Passed"
+      },
+      {
+        "name": "0x05 is transmitted as 0x0581",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581",
+        "result": "Passed"
+      },
+      {
+        "name": "0x29 is transmitted as 0x2881",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881",
+        "result": "Passed"
+      },
+      {
+        "name": "0xc001c0de is transmitted as 0xc000711be1",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1",
+        "result": "Passed"
+      },
+      {
+        "name": "six byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.six byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "seven byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "eight byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "twenty byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "empty message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.empty message",
+        "result": "Passed"
+      },
+      {
+        "name": "zero message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.zero message",
+        "result": "Passed"
+      },
+      {
+        "name": "0x0300 is decoded to 0x02",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02",
+        "result": "Passed"
+      },
+      {
+        "name": "0x0581 is decoded to 0x05",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05",
+        "result": "Passed"
+      },
+      {
+        "name": "0x2881 is decoded to 0x29",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29",
+        "result": "Passed"
+      },
+      {
+        "name": "first byte has wrong parity",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity",
+        "result": "Passed"
+      },
+      {
+        "name": "second byte has wrong parity",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity",
+        "result": "Passed"
+      },
+      {
+        "name": "0xcf4b00 is decoded to 0xce94",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94",
+        "result": "Passed"
+      },
+      {
+        "name": "0xe2566500 is decoded to 0xe2ad90",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90",
+        "result": "Passed"
+      },
+      {
+        "name": "six byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.six byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "seven byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.seven byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "last byte has wrong parity",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity",
+        "result": "Passed"
+      },
+      {
+        "name": "eight byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.eight byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "twenty byte message",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.twenty byte message",
+        "result": "Passed"
+      },
+      {
+        "name": "wrong parity on 16th byte",
+        "expandedPath": "IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte",
+        "result": "Passed"
+      }
+    ],
+    "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[32m[+] /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_cbyg5h2z/intergalactic-transmission/IntergalacticTransmission.tests.ps1\u001b[0m\u001b[90m 336ms\u001b[0m\u001b[90m (26 tests)\u001b[0m\n\u001b[97mTests completed in 340ms\u001b[0m\n\u001b[32mTests Passed: 26, \u001b[0m\u001b[90mFailed: 0, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":26,\"passedCount\":26,\"failedCount\":0,\"skippedCount\":0,\"tests\":[{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.empty message\",\"result\":\"Passed\"},{\"name\":\"0x00 is transmitted as 0x0000\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\",\"result\":\"Passed\"},{\"name\":\"0x02 is transmitted as 0x0300\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\",\"result\":\"Passed\"},{\"name\":\"0x06 is transmitted as 0x0600\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\",\"result\":\"Passed\"},{\"name\":\"0x05 is transmitted as 0x0581\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\",\"result\":\"Passed\"},{\"name\":\"0x29 is transmitted as 0x2881\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\",\"result\":\"Passed\"},{\"name\":\"0xc001c0de is transmitted as 0xc000711be1\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\",\"result\":\"Passed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\",\"result\":\"Passed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\",\"result\":\"Passed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\",\"result\":\"Passed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\",\"result\":\"Passed\"},{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.empty message\",\"result\":\"Passed\"},{\"name\":\"zero message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.zero message\",\"result\":\"Passed\"},{\"name\":\"0x0300 is decoded to 0x02\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\",\"result\":\"Passed\"},{\"name\":\"0x0581 is decoded to 0x05\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\",\"result\":\"Passed\"},{\"name\":\"0x2881 is decoded to 0x29\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\",\"result\":\"Passed\"},{\"name\":\"first byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\",\"result\":\"Passed\"},{\"name\":\"second byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\",\"result\":\"Passed\"},{\"name\":\"0xcf4b00 is decoded to 0xce94\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\",\"result\":\"Passed\"},{\"name\":\"0xe2566500 is decoded to 0xe2ad90\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\",\"result\":\"Passed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.six byte message\",\"result\":\"Passed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.seven byte message\",\"result\":\"Passed\"},{\"name\":\"last byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\",\"result\":\"Passed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.eight byte message\",\"result\":\"Passed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.twenty byte message\",\"result\":\"Passed\"},{\"name\":\"wrong parity on 16th byte\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\",\"result\":\"Passed\"}]}\n",
+    "stderr": "",
+    "working_tree_hashes_unchanged": true
+  },
+  "failure_mode_checks": {
+    "assertion_failure": {
+      "executed": true,
+      "returncode": 1,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 26,
+      "passed_count": 0,
+      "failed_count": 26,
+      "skipped_count": 0,
+      "tests": [
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x00 is transmitted as 0x0000",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000",
+          "result": "Failed"
+        },
+        {
+          "name": "0x02 is transmitted as 0x0300",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300",
+          "result": "Failed"
+        },
+        {
+          "name": "0x06 is transmitted as 0x0600",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600",
+          "result": "Failed"
+        },
+        {
+          "name": "0x05 is transmitted as 0x0581",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581",
+          "result": "Failed"
+        },
+        {
+          "name": "0x29 is transmitted as 0x2881",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881",
+          "result": "Failed"
+        },
+        {
+          "name": "0xc001c0de is transmitted as 0xc000711be1",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "zero message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.zero message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0300 is decoded to 0x02",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0581 is decoded to 0x05",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05",
+          "result": "Failed"
+        },
+        {
+          "name": "0x2881 is decoded to 0x29",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29",
+          "result": "Failed"
+        },
+        {
+          "name": "first byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "second byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "0xcf4b00 is decoded to 0xce94",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94",
+          "result": "Failed"
+        },
+        {
+          "name": "0xe2566500 is decoded to 0xe2ad90",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "last byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "wrong parity on 16th byte",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte",
+          "result": "Failed"
+        }
+      ],
+      "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.empty message\u001b[0m\u001b[90m 41ms\u001b[0m\n\u001b[91m Expected a collection @() with length 0, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:11\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected a collection @(0, 0) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:18\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(3, 0) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:25\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(6, 0) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:32\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(5, 129) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:39\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(40, 129) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:46\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected a collection @(192, 0, 113, 27, 225) with length 5, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:53\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(71, 184, 153, 172, 23, 160, 132) with length 7, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:60\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\u001b[0m\u001b[90m 8ms\u001b[0m\n\u001b[91m Expected a collection @(71, 184, 153, 172, 23, 160, 197, 66) with length 8, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:67\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\u001b[0m\u001b[90m 9ms\u001b[0m\n\u001b[91m Expected a collection @(192, 0, 68, 102, 125, 6, 120, 66, 33, 129) with length 10, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:74\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected a collection @(68, 189, 24, 175, 39, 27, 165, 231, 108, 144, ...13 more) with length 23, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:88\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.empty message\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected a collection @() with length 0, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:97\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.zero message\u001b[0m\u001b[90m 13ms\u001b[0m\n\u001b[91m Expected collections to be the same, but they were different.\n\u001b[91m Collection lengths are both 1.\n\u001b[91m Collections differ at index 0.\n\u001b[91m Expected: 0\n\u001b[91m But was:  255\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:104\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected collections to be the same, but they were different.\n\u001b[91m Collection lengths are both 1.\n\u001b[91m Collections differ at index 0.\n\u001b[91m Expected: 2\n\u001b[91m But was:  255\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:111\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected collections to be the same, but they were different.\n\u001b[91m Collection lengths are both 1.\n\u001b[91m Collections differ at index 0.\n\u001b[91m Expected: 5\n\u001b[91m But was:  255\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:118\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected collections to be the same, but they were different.\n\u001b[91m Collection lengths are both 1.\n\u001b[91m Collections differ at index 0.\n\u001b[91m Expected: 41\n\u001b[91m But was:  255\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:125\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\u001b[0m\u001b[90m 8ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but no exception was thrown.\n\u001b[91m at { Invoke-Receiver -Sequence @(0x07, 0x00) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:129\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but no exception was thrown.\n\u001b[91m at { Invoke-Receiver -Sequence @(0x03, 0x68) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:133\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(206, 148) with length 2, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:140\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(226, 173, 144) with length 3, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:147\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.six byte message\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(71, 114, 101, 97, 116, 33) with length 6, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:154\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.seven byte message\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected a collection @(71, 114, 101, 97, 116, 49, 33) with length 7, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:161\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but no exception was thrown.\n\u001b[91m at { Invoke-Receiver -Sequence @(0x47, 0xb8, 0x99, 0xac, 0x17, 0xa0, 0xc5, 0x43) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:165\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.eight byte message\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected a collection @(192, 1, 19, 55, 192, 222, 33, 33) with length 8, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:172\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.twenty byte message\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected a collection @(69, 120, 101, 114, 99, 105, 115, 109, 32, 105, ...10 more) with length 20, but got a collection 255 with length 1.\n\u001b[91m at $got | Should -Be $expected, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:186\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but no exception was thrown.\n\u001b[91m at ) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:194\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_2gxztjbu/intergalactic-transmission/IntergalacticTransmission.tests.ps1:190\u001b[0m\n\u001b[97mTests completed in 386ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 26, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":26,\"passedCount\":0,\"failedCount\":26,\"skippedCount\":0,\"tests\":[{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.empty message\",\"result\":\"Failed\"},{\"name\":\"0x00 is transmitted as 0x0000\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\",\"result\":\"Failed\"},{\"name\":\"0x02 is transmitted as 0x0300\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\",\"result\":\"Failed\"},{\"name\":\"0x06 is transmitted as 0x0600\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\",\"result\":\"Failed\"},{\"name\":\"0x05 is transmitted as 0x0581\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\",\"result\":\"Failed\"},{\"name\":\"0x29 is transmitted as 0x2881\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\",\"result\":\"Failed\"},{\"name\":\"0xc001c0de is transmitted as 0xc000711be1\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.empty message\",\"result\":\"Failed\"},{\"name\":\"zero message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.zero message\",\"result\":\"Failed\"},{\"name\":\"0x0300 is decoded to 0x02\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\",\"result\":\"Failed\"},{\"name\":\"0x0581 is decoded to 0x05\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\",\"result\":\"Failed\"},{\"name\":\"0x2881 is decoded to 0x29\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\",\"result\":\"Failed\"},{\"name\":\"first byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"second byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"0xcf4b00 is decoded to 0xce94\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\",\"result\":\"Failed\"},{\"name\":\"0xe2566500 is decoded to 0xe2ad90\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.seven byte message\",\"result\":\"Failed\"},{\"name\":\"last byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"wrong parity on 16th byte\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\",\"result\":\"Failed\"}]}\n",
+      "stderr": "",
+      "working_tree_hashes_unchanged": true
+    },
+    "zero_test_run": {
+      "executed": true,
+      "returncode": 1,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 0,
+      "passed_count": 0,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "tests": [],
+      "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[97mTests completed in 45ms\u001b[0m\n\u001b[32mTests Passed: 0, \u001b[0m\u001b[90mFailed: 0, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":0,\"passedCount\":0,\"failedCount\":0,\"skippedCount\":0,\"tests\":[]}\n",
+      "stderr": "",
+      "working_tree_hashes_unchanged": true
+    },
+    "nonzero_child_exit": {
+      "executed": true,
+      "returncode": 1,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 26,
+      "passed_count": 0,
+      "failed_count": 26,
+      "skipped_count": 0,
+      "tests": [
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x00 is transmitted as 0x0000",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000",
+          "result": "Failed"
+        },
+        {
+          "name": "0x02 is transmitted as 0x0300",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300",
+          "result": "Failed"
+        },
+        {
+          "name": "0x06 is transmitted as 0x0600",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600",
+          "result": "Failed"
+        },
+        {
+          "name": "0x05 is transmitted as 0x0581",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581",
+          "result": "Failed"
+        },
+        {
+          "name": "0x29 is transmitted as 0x2881",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881",
+          "result": "Failed"
+        },
+        {
+          "name": "0xc001c0de is transmitted as 0xc000711be1",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "zero message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.zero message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0300 is decoded to 0x02",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0581 is decoded to 0x05",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05",
+          "result": "Failed"
+        },
+        {
+          "name": "0x2881 is decoded to 0x29",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29",
+          "result": "Failed"
+        },
+        {
+          "name": "first byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "second byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "0xcf4b00 is decoded to 0xce94",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94",
+          "result": "Failed"
+        },
+        {
+          "name": "0xe2566500 is decoded to 0xe2ad90",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "last byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "wrong parity on 16th byte",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte",
+          "result": "Failed"
+        }
+      ],
+      "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_ofg1j1t9/intergalactic-transmission/IntergalacticTransmission.tests.ps1 failed with:\u001b[0m\n\u001b[91mParseException: At /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_ofg1j1t9/intergalactic-transmission/IntergalacticTransmission.ps1:1 char:29\n\u001b[91m+ Function Invoke-Transmitter { syntax error\n\u001b[91m+                             ~\n\u001b[91mMissing closing '}' in statement block or type definition.\n\u001b[91mat <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_ofg1j1t9/intergalactic-transmission/IntergalacticTransmission.tests.ps1:2\u001b[0m\n\u001b[97mTests completed in 161ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 26, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n\u001b[91mContainer failed: 1\u001b[0m\n\u001b[91m  - /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_ofg1j1t9/intergalactic-transmission/IntergalacticTransmission.tests.ps1\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":26,\"passedCount\":0,\"failedCount\":26,\"skippedCount\":0,\"tests\":[{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.empty message\",\"result\":\"Failed\"},{\"name\":\"0x00 is transmitted as 0x0000\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\",\"result\":\"Failed\"},{\"name\":\"0x02 is transmitted as 0x0300\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\",\"result\":\"Failed\"},{\"name\":\"0x06 is transmitted as 0x0600\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\",\"result\":\"Failed\"},{\"name\":\"0x05 is transmitted as 0x0581\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\",\"result\":\"Failed\"},{\"name\":\"0x29 is transmitted as 0x2881\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\",\"result\":\"Failed\"},{\"name\":\"0xc001c0de is transmitted as 0xc000711be1\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.empty message\",\"result\":\"Failed\"},{\"name\":\"zero message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.zero message\",\"result\":\"Failed\"},{\"name\":\"0x0300 is decoded to 0x02\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\",\"result\":\"Failed\"},{\"name\":\"0x0581 is decoded to 0x05\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\",\"result\":\"Failed\"},{\"name\":\"0x2881 is decoded to 0x29\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\",\"result\":\"Failed\"},{\"name\":\"first byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"second byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"0xcf4b00 is decoded to 0xce94\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\",\"result\":\"Failed\"},{\"name\":\"0xe2566500 is decoded to 0xe2ad90\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.seven byte message\",\"result\":\"Failed\"},{\"name\":\"last byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"wrong parity on 16th byte\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\",\"result\":\"Failed\"}]}\n",
+      "stderr": "",
+      "working_tree_hashes_unchanged": true
+    },
+    "learner_stub": {
+      "executed": true,
+      "returncode": 1,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 26,
+      "passed_count": 0,
+      "failed_count": 26,
+      "skipped_count": 0,
+      "tests": [
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x00 is transmitted as 0x0000",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000",
+          "result": "Failed"
+        },
+        {
+          "name": "0x02 is transmitted as 0x0300",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300",
+          "result": "Failed"
+        },
+        {
+          "name": "0x06 is transmitted as 0x0600",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600",
+          "result": "Failed"
+        },
+        {
+          "name": "0x05 is transmitted as 0x0581",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581",
+          "result": "Failed"
+        },
+        {
+          "name": "0x29 is transmitted as 0x2881",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881",
+          "result": "Failed"
+        },
+        {
+          "name": "0xc001c0de is transmitted as 0xc000711be1",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "empty message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.empty message",
+          "result": "Failed"
+        },
+        {
+          "name": "zero message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.zero message",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0300 is decoded to 0x02",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02",
+          "result": "Failed"
+        },
+        {
+          "name": "0x0581 is decoded to 0x05",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05",
+          "result": "Failed"
+        },
+        {
+          "name": "0x2881 is decoded to 0x29",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29",
+          "result": "Failed"
+        },
+        {
+          "name": "first byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "second byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "0xcf4b00 is decoded to 0xce94",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94",
+          "result": "Failed"
+        },
+        {
+          "name": "0xe2566500 is decoded to 0xe2ad90",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90",
+          "result": "Failed"
+        },
+        {
+          "name": "six byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.six byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "seven byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.seven byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "last byte has wrong parity",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity",
+          "result": "Failed"
+        },
+        {
+          "name": "eight byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.eight byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "twenty byte message",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.twenty byte message",
+          "result": "Failed"
+        },
+        {
+          "name": "wrong parity on 16th byte",
+          "expandedPath": "IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte",
+          "result": "Failed"
+        }
+      ],
+      "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.empty message\u001b[0m\u001b[90m 14ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:8\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:15\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:22\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\u001b[0m\u001b[90m 12ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:29\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:36\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:43\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:50\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:57\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:64\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:71\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Transmitter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:20\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:78\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.empty message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:94\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.zero message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:101\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:108\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:115\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:122\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\u001b[0m\u001b[90m 26ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but the message was 'Please implement this function'. from /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42 char:5\n\u001b[91m     +     Throw \"Please implement this function\"\n\u001b[91m     +     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\u001b[91m at { Invoke-Receiver -Sequence @(0x07, 0x00) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:129\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but the message was 'Please implement this function'. from /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42 char:5\n\u001b[91m     +     Throw \"Please implement this function\"\n\u001b[91m     +     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\u001b[91m at { Invoke-Receiver -Sequence @(0x03, 0x68) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:133\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:137\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:144\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.six byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:151\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.seven byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:158\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but the message was 'Please implement this function'. from /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42 char:5\n\u001b[91m     +     Throw \"Please implement this function\"\n\u001b[91m     +     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\u001b[91m at { Invoke-Receiver -Sequence @(0x47, 0xb8, 0x99, 0xac, 0x17, 0xa0, 0xc5, 0x43) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:165\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.eight byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:169\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.twenty byte message\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Receiver, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:176\u001b[0m\n\u001b[91m[-] IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected an exception with message like '*wrong parity*' to be thrown, but the message was 'Please implement this function'. from /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.ps1:42 char:5\n\u001b[91m     +     Throw \"Please implement this function\"\n\u001b[91m     +     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\u001b[91m at ) } | Should -Throw \"*wrong parity*\", /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:194\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t040_pester_vq8itbfs/intergalactic-transmission/IntergalacticTransmission.tests.ps1:190\u001b[0m\n\u001b[97mTests completed in 295ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 26, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":26,\"passedCount\":0,\"failedCount\":26,\"skippedCount\":0,\"tests\":[{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.empty message\",\"result\":\"Failed\"},{\"name\":\"0x00 is transmitted as 0x0000\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x00 is transmitted as 0x0000\",\"result\":\"Failed\"},{\"name\":\"0x02 is transmitted as 0x0300\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x02 is transmitted as 0x0300\",\"result\":\"Failed\"},{\"name\":\"0x06 is transmitted as 0x0600\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x06 is transmitted as 0x0600\",\"result\":\"Failed\"},{\"name\":\"0x05 is transmitted as 0x0581\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x05 is transmitted as 0x0581\",\"result\":\"Failed\"},{\"name\":\"0x29 is transmitted as 0x2881\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0x29 is transmitted as 0x2881\",\"result\":\"Failed\"},{\"name\":\"0xc001c0de is transmitted as 0xc000711be1\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.0xc001c0de is transmitted as 0xc000711be1\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.seven byte message\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Calculate transmit sequences.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"empty message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.empty message\",\"result\":\"Failed\"},{\"name\":\"zero message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.zero message\",\"result\":\"Failed\"},{\"name\":\"0x0300 is decoded to 0x02\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0300 is decoded to 0x02\",\"result\":\"Failed\"},{\"name\":\"0x0581 is decoded to 0x05\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x0581 is decoded to 0x05\",\"result\":\"Failed\"},{\"name\":\"0x2881 is decoded to 0x29\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0x2881 is decoded to 0x29\",\"result\":\"Failed\"},{\"name\":\"first byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.first byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"second byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.second byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"0xcf4b00 is decoded to 0xce94\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xcf4b00 is decoded to 0xce94\",\"result\":\"Failed\"},{\"name\":\"0xe2566500 is decoded to 0xe2ad90\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.0xe2566500 is decoded to 0xe2ad90\",\"result\":\"Failed\"},{\"name\":\"six byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.six byte message\",\"result\":\"Failed\"},{\"name\":\"seven byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.seven byte message\",\"result\":\"Failed\"},{\"name\":\"last byte has wrong parity\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.last byte has wrong parity\",\"result\":\"Failed\"},{\"name\":\"eight byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.eight byte message\",\"result\":\"Failed\"},{\"name\":\"twenty byte message\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.twenty byte message\",\"result\":\"Failed\"},{\"name\":\"wrong parity on 16th byte\",\"expandedPath\":\"IntergalacticTransmission test cases.Decode received messages.wrong parity on 16th byte\",\"result\":\"Failed\"}]}\n",
+      "stderr": "",
+      "working_tree_hashes_unchanged": true
+    }
+  },
+  "assertions": {
+    "learner_stub_unsolved": true,
+    "learner_hashes_unchanged": true,
+    "all_enabled_tests_pass": true,
+    "contract_examples_match": true,
+    "assertion_failure_rejected": true,
+    "zero_test_run_rejected": true,
+    "nonzero_child_exit_rejected": true,
+    "learner_stub_rejected": true
+  },
+  "exit_code": 0
+}
