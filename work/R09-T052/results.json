@@ -1,0 +1,114 @@
+{
+  "task_id": "R09-T052",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.15/bin/python3",
+    "tools/course_checks/r09-t052.py"
+  ],
+  "tool_versions": {
+    "python3": "3.15.2",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0",
+    "configlet": "4.0.3"
+  },
+  "inputs": {
+    "exercise": "exercises/practice/relative-distance",
+    "config_json": "exercises/practice/relative-distance/.meta/config.json",
+    "tests_toml": "exercises/practice/relative-distance/.meta/tests.toml",
+    "test_file": "exercises/practice/relative-distance/RelativeDistance.tests.ps1",
+    "example_file": "exercises/practice/relative-distance/.meta/RelativeDistance.example.ps1",
+    "anchor_describe": "RelativeDistance test cases",
+    "anchor_cases": [
+      "Direct parent-child relation",
+      "Sibling relationship"
+    ]
+  },
+  "learner_hashes": {
+    "RelativeDistance.ps1": {
+      "before": "22d267bc6a93e2191036284ddc67cbbbbe314218fadf183607a0ed0a861dfc38",
+      "after": "22d267bc6a93e2191036284ddc67cbbbbe314218fadf183607a0ed0a861dfc38"
+    },
+    "RelativeDistance.tests.ps1": {
+      "before": "7050e15e91f8b0aaca3a37b98e81bb3345e2153eaa0f59f56a02b34154498b69",
+      "after": "7050e15e91f8b0aaca3a37b98e81bb3345e2153eaa0f59f56a02b34154498b69"
+    },
+    "unchanged": true
+  },
+  "expected": {
+    "stub_unsolved": true,
+    "hashes_unchanged": true,
+    "missing_anchors": [],
+    "missing_enabled_cases": [],
+    "unexpected_excluded_cases": [],
+    "two_copy_normalized_match": true,
+    "pester_executed": true,
+    "pester_returncode": 0,
+    "pester_total_count": 7,
+    "pester_failed_count": 0,
+    "failure_modes_rejected": true
+  },
+  "actual": {
+    "task_id": "R09-T052",
+    "exercise": "exercises/practice/relative-distance",
+    "mode": "reference",
+    "stub_unsolved": true,
+    "round_trip": {
+      "total_toml_entries": 7,
+      "enabled_count": 7,
+      "excluded_count": 0,
+      "pester_describes": [
+        "RelativeDistance test cases"
+      ],
+      "pester_it_cases": [
+        "Direct parent-child relation",
+        "Sibling relationship",
+        "Two degrees of separation, grandchild",
+        "Unrelated individuals",
+        "Complex graph, cousins",
+        "Complex graph, no shortcut, far removed nephew",
+        "Complex graph, some shortcuts, cross-down and cross-up, cousins several times removed, with unrelated family tree"
+      ],
+      "missing_anchors": [],
+      "missing_enabled_cases": [],
+      "unexpected_excluded_cases": [],
+      "two_copy_normalized_match": true
+    },
+    "pester": {
+      "executed": true,
+      "returncode": 0,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 7,
+      "passed_count": 7,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "stdout": "\nRunning tests from 1 files.\n[+] /private/var/folders/76/w5grqgyn7bd5tvr3wn4rp4zc0000gn/T/r09_t052_pester_gr6gkry1/relative-distance/RelativeDistance.tests.ps1 171ms (7 tests)\nTests completed in 176ms\nTests Passed: 7, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0\n__PESTER_JSON__{\"failedCount\":0,\"passedCount\":7,\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"skippedCount\":0,\"totalCount\":7}\n",
+      "stderr": ""
+    },
+    "passed": true,
+    "failure_reasons": []
+  },
+  "failure_modes": {
+    "assertion_failure": {
+      "exit_code": 1,
+      "failed_count": 7,
+      "total_count": 7,
+      "rejected_nonzero": true
+    },
+    "zero_test_run": {
+      "exit_code": 1,
+      "total_count": 0,
+      "rejected_nonzero": true
+    },
+    "nonzero_child_exit": {
+      "exit_code": 1,
+      "child_returncode": 1,
+      "rejected_nonzero": true
+    },
+    "learner_stub_fails": {
+      "exit_code": 1,
+      "failed_count": 7,
+      "rejected_nonzero": true
+    }
+  },
+  "exit_code": 0
+}
