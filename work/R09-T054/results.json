@@ -1,0 +1,309 @@
+{
+  "task_id": "R09-T054",
+  "exercise": "exercises/practice/micro-blog",
+  "tool_versions": {
+    "python3": "3.15.2",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "learner_hashes": {
+    "MicroBlog.ps1": {
+      "before": "42a4de4e032f3d6056b619c1d536b1f6da73fdf9b798c0ccc4afc7456aeed4eb",
+      "after": "42a4de4e032f3d6056b619c1d536b1f6da73fdf9b798c0ccc4afc7456aeed4eb"
+    },
+    "MicroBlog.tests.ps1": {
+      "before": "08ffd68815cd2ca6823cb181a4e4c2eef6072e282ad9637dd54601c77a7e4d99",
+      "after": "08ffd68815cd2ca6823cb181a4e4c2eef6072e282ad9637dd54601c77a7e4d99"
+    },
+    "unchanged": true
+  },
+  "stub_unsolved": true,
+  "anchors": [
+    "MicroBlog test cases",
+    "English language short",
+    "English language long"
+  ],
+  "anchors_present": true,
+  "all_before_after_outputs_match": true,
+  "expected": {
+    "total_count": 16,
+    "failed_count": 0,
+    "all_before_after_outputs_match": true,
+    "failure_modes_rejected": true
+  },
+  "actual": {
+    "before_reference": {
+      "mode": "before-reference",
+      "child_returncode": 0,
+      "check_exit_code": 0,
+      "total_count": 16,
+      "passed_count": 16,
+      "failed_count": 0,
+      "passed_names": [
+        "English language short",
+        "English language long",
+        "German language short  -Post broth ",
+        "German language long  -Post bear carpet → beards ",
+        "Bulgarian language short  -Post good ",
+        "Greek language short  -Post health ",
+        "Maths short",
+        "Maths long",
+        "English and emoji short",
+        "Emoji short",
+        "Emoji long",
+        "Royal Flush?",
+        "Chess pieces",
+        "Zodiac signs",
+        "Music notes",
+        "Egyptian Hieroglyphs"
+      ],
+      "failed_names": []
+    },
+    "after_reference": {
+      "mode": "after-reference",
+      "child_returncode": 0,
+      "check_exit_code": 0,
+      "total_count": 16,
+      "passed_count": 16,
+      "failed_count": 0,
+      "passed_names": [
+        "English language short",
+        "English language long",
+        "German language short  -Post broth ",
+        "German language long  -Post bear carpet → beards ",
+        "Bulgarian language short  -Post good ",
+        "Greek language short  -Post health ",
+        "Maths short",
+        "Maths long",
+        "English and emoji short",
+        "Emoji short",
+        "Emoji long",
+        "Royal Flush?",
+        "Chess pieces",
+        "Zodiac signs",
+        "Music notes",
+        "Egyptian Hieroglyphs"
+      ],
+      "failed_names": []
+    },
+    "before_after_comparisons": [
+      {
+        "name": "empty string boundary",
+        "input": "",
+        "before": "",
+        "after": "",
+        "match": true
+      },
+      {
+        "name": "English language short",
+        "input": "Hi",
+        "before": "Hi",
+        "after": "Hi",
+        "match": true
+      },
+      {
+        "name": "English language long",
+        "input": "Hello there",
+        "before": "Hello",
+        "after": "Hello",
+        "match": true
+      },
+      {
+        "name": "German language short (broth)",
+        "input": "brühe",
+        "before": "brühe",
+        "after": "brühe",
+        "match": true
+      },
+      {
+        "name": "German language long (bear carpet -> beards)",
+        "input": "Bärteppich",
+        "before": "Bärte",
+        "after": "Bärte",
+        "match": true
+      },
+      {
+        "name": "Bulgarian language short (good)",
+        "input": "Добър",
+        "before": "Добър",
+        "after": "Добър",
+        "match": true
+      },
+      {
+        "name": "Greek language short (health)",
+        "input": "υγειά",
+        "before": "υγειά",
+        "after": "υγειά",
+        "match": true
+      },
+      {
+        "name": "Maths short",
+        "input": "a=πr²",
+        "before": "a=πr²",
+        "after": "a=πr²",
+        "match": true
+      },
+      {
+        "name": "Maths long",
+        "input": "∅⊊ℕ⊊ℤ⊊ℚ⊊ℝ⊊ℂ",
+        "before": "∅⊊ℕ⊊ℤ",
+        "after": "∅⊊ℕ⊊ℤ",
+        "match": true
+      },
+      {
+        "name": "English and emoji short",
+        "input": "Fly 🛫",
+        "before": "Fly 🛫",
+        "after": "Fly 🛫",
+        "match": true
+      },
+      {
+        "name": "Emoji short",
+        "input": "💇",
+        "before": "💇",
+        "after": "💇",
+        "match": true
+      },
+      {
+        "name": "Emoji long",
+        "input": "❄🌡🤧🤒🏥🕰😀",
+        "before": "❄🌡🤧🤒🏥",
+        "after": "❄🌡🤧🤒🏥",
+        "match": true
+      },
+      {
+        "name": "Royal Flush?",
+        "input": "🃎🂸🃅🃋🃍🃁🃊",
+        "before": "🃎🂸🃅🃋🃍",
+        "after": "🃎🂸🃅🃋🃍",
+        "match": true
+      },
+      {
+        "name": "Chess pieces",
+        "input": "♜♞♝♛♚♟︎",
+        "before": "♜♞♝♛♚",
+        "after": "♜♞♝♛♚",
+        "match": true
+      },
+      {
+        "name": "Zodiac signs",
+        "input": "♈︎♉︎♊︎♋︎♌︎♍︎♎︎♏︎♐︎♑︎♒︎♓︎",
+        "before": "♈︎♉︎♊︎♋︎♌︎",
+        "after": "♈︎♉︎♊︎♋︎♌︎",
+        "match": true
+      },
+      {
+        "name": "Music notes",
+        "input": "𝄠♭𝅘𝅥𝆕♫♬𝅘𝅥𝅯♯",
+        "before": "𝄠♭𝅘𝅥𝆕♫",
+        "after": "𝄠♭𝅘𝅥𝆕♫",
+        "match": true
+      },
+      {
+        "name": "Egyptian Hieroglyphs",
+        "input": "𓂀𓅁𓅊𓁁☥𓁏",
+        "before": "𓂀𓅁𓅊𓁁☥",
+        "after": "𓂀𓅁𓅊𓁁☥",
+        "match": true
+      }
+    ],
+    "failure_modes": {
+      "broken_reference": {
+        "mode": "broken-ref",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 16,
+        "passed_count": 0,
+        "failed_count": 16,
+        "passed_names": [],
+        "failed_names": [
+          "English language short",
+          "English language long",
+          "German language short  -Post broth ",
+          "German language long  -Post bear carpet → beards ",
+          "Bulgarian language short  -Post good ",
+          "Greek language short  -Post health ",
+          "Maths short",
+          "Maths long",
+          "English and emoji short",
+          "Emoji short",
+          "Emoji long",
+          "Royal Flush?",
+          "Chess pieces",
+          "Zodiac signs",
+          "Music notes",
+          "Egyptian Hieroglyphs"
+        ]
+      },
+      "zero_test": {
+        "mode": "zero-test",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 0,
+        "passed_count": 0,
+        "failed_count": 0,
+        "passed_names": [
+          null
+        ],
+        "failed_names": [
+          null
+        ]
+      },
+      "nonzero_exit": {
+        "mode": "nonzero-exit",
+        "child_returncode": 1,
+        "check_exit_code": 1,
+        "total_count": 16,
+        "passed_count": 16,
+        "failed_count": 0,
+        "passed_names": [
+          "English language short",
+          "English language long",
+          "German language short  -Post broth ",
+          "German language long  -Post bear carpet → beards ",
+          "Bulgarian language short  -Post good ",
+          "Greek language short  -Post health ",
+          "Maths short",
+          "Maths long",
+          "English and emoji short",
+          "Emoji short",
+          "Emoji long",
+          "Royal Flush?",
+          "Chess pieces",
+          "Zodiac signs",
+          "Music notes",
+          "Egyptian Hieroglyphs"
+        ],
+        "failed_names": []
+      },
+      "learner_stub": {
+        "mode": "stub",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 16,
+        "passed_count": 0,
+        "failed_count": 16,
+        "passed_names": [],
+        "failed_names": [
+          "English language short",
+          "English language long",
+          "German language short  -Post broth ",
+          "German language long  -Post bear carpet → beards ",
+          "Bulgarian language short  -Post good ",
+          "Greek language short  -Post health ",
+          "Maths short",
+          "Maths long",
+          "English and emoji short",
+          "Emoji short",
+          "Emoji long",
+          "Royal Flush?",
+          "Chess pieces",
+          "Zodiac signs",
+          "Music notes",
+          "Egyptian Hieroglyphs"
+        ]
+      }
+    }
+  },
+  "exit_code": 0
+}

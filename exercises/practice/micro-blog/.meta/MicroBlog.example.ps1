@@ -17,19 +17,14 @@ Function Invoke-MicroBlog() {
     Param(
         [string]$Post
     )
-    # Split the input string into individual characters
-    $charArray = [System.Globalization.StringInfo]::ParseCombiningCharacters($Post)
-    $charList = @()
-
-    $i = 0
-    while ($charList.Count -lt 5 -and $i -lt $charArray.Length) {
-        $start = $charArray[$i]
-        $end = $i -lt $charArray.Length - 1 ? $charArray[$i + 1] : $Post.Length
-        $character = $Post.Substring($start, $end - $start)
-
-        # Add the character to the list
-        $charList += $character
-        $i++
+    $maxTextElements = 5
+    # Invariant: ParseCombiningCharacters returns the UTF-16 start indices of Unicode text elements
+    # (grapheme clusters), so slicing up to $textElementStarts[$maxTextElements] keeps surrogate pairs
+    # and combining sequences intact instead of splitting mid-character.
+    $textElementStarts = [System.Globalization.StringInfo]::ParseCombiningCharacters($Post)
+    if ($textElementStarts.Length -le $maxTextElements) {
+        return $Post
     }
-    -join $charList
+
+    return $Post.Substring(0, $textElementStarts[$maxTextElements])
 }
