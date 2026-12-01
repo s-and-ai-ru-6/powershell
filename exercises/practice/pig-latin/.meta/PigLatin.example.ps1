@@ -29,6 +29,13 @@ Function Invoke-PigLatin() {
     Param(
         [string]$Text
     )
+    # Complexity & invariant:
+    # - Input size is W space-separated words (total length N characters).
+    # - Splitting ($Text -split " ") and joining ($translated -join " ") each take O(N) time and O(N) space.
+    # - For each word, the anchored regex `^(x(?!r)|y(?!t)|[^aeiouqxy]*(?:qu?)?)(.+)$` matches a single
+    #   leading consonant/cluster prefix in linear time relative to that word's length (no catastrophic backtracking
+    #   on valid alphabetic words because the prefix class excludes vowels and ends before `(.+)`).
+    # - Total time and auxiliary space are O(N) (or O(W * L_avg)), plus constant PowerShell pipeline overhead per word.
     $pattern = "^(x(?!r)|y(?!t)|[^aeiouqxy]*(?:qu?)?)(.+)$"
     
     $translated = $Text -split " " | ForEach-Object {

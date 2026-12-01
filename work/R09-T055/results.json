@@ -1,0 +1,257 @@
+{
+  "task_id": "R09-T055",
+  "exercise": "exercises/practice/pig-latin",
+  "tool_versions": {
+    "python3": "3.15.2",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "learner_hashes": {
+    "PigLatin.ps1": {
+      "before": "06f536cb5316543fae6e0a739074b18b2d80f3865fd57537d9c3804df6eeceaf",
+      "after": "06f536cb5316543fae6e0a739074b18b2d80f3865fd57537d9c3804df6eeceaf"
+    },
+    "PigLatin.tests.ps1": {
+      "before": "0fe03acd0e3cf985f8eb54e748e4a910192b3b12b1fc33ac7e21bf33573a9003",
+      "after": "0fe03acd0e3cf985f8eb54e748e4a910192b3b12b1fc33ac7e21bf33573a9003"
+    },
+    "unchanged": true
+  },
+  "stub_unsolved": true,
+  "expected": {
+    "pester_total_count": 23,
+    "pester_failed_count": 0,
+    "named_cases_present": true,
+    "scaling_sizes_count": 3,
+    "min_repetitions_per_size": 5,
+    "failure_modes_rejected": true
+  },
+  "actual": {
+    "reference": {
+      "mode": "reference",
+      "child_returncode": 0,
+      "check_exit_code": 0,
+      "total_count": 23,
+      "passed_count": 23,
+      "failed_count": 0,
+      "passed_names": [
+        "word beginning with a",
+        "word beginning with e",
+        "word beginning with i",
+        "word beginning with o",
+        "word beginning with u",
+        "word beginning with a vowel and followed by a qu",
+        "word beginning with p",
+        "word beginning with k",
+        "word beginning with x",
+        "word beginning with q without a following u",
+        "word beginning with consonant and vowel containing qu",
+        "word beginning with ch",
+        "word beginning with qu",
+        "word beginning with qu and a preceding consonant",
+        "word beginning with th",
+        "word beginning with thr",
+        "word beginning with sch",
+        "word beginning with yt",
+        "word beginning with xr",
+        "y is treated like a consonant at the beginning of a word",
+        "y is treated like a vowel at the end of a consonant cluster",
+        "y as the second letter in a two-letter word",
+        "a whole phrase"
+      ],
+      "failed_names": []
+    },
+    "named_cases_present": true,
+    "scaling": {
+      "cold_pwsh_startup": {
+        "repetitions": 5,
+        "samples_ms": [
+          162.652,
+          149.15,
+          147.842,
+          147.526,
+          150.986
+        ],
+        "median_ms": 149.15
+      },
+      "in_process_measurements": [
+        {
+          "word_count": 50,
+          "char_length": 289,
+          "correctness_verified": true,
+          "repetitions": 7,
+          "samples_ms": [
+            0.7125,
+            0.424,
+            3.6502,
+            0.424,
+            0.3728,
+            0.3665,
+            0.3595
+          ],
+          "min_ms": 0.3595,
+          "median_ms": 0.424,
+          "max_ms": 3.6502,
+          "median_us_per_word": 8.48
+        },
+        {
+          "word_count": 250,
+          "char_length": 1449,
+          "correctness_verified": true,
+          "repetitions": 7,
+          "samples_ms": [
+            1.625,
+            1.6456,
+            1.8812,
+            1.7038,
+            2.5713,
+            1.673,
+            1.7584
+          ],
+          "min_ms": 1.625,
+          "median_ms": 1.7038,
+          "max_ms": 2.5713,
+          "median_us_per_word": 6.815
+        },
+        {
+          "word_count": 1000,
+          "char_length": 5799,
+          "correctness_verified": true,
+          "repetitions": 7,
+          "samples_ms": [
+            7.1563,
+            6.7714,
+            7.0568,
+            7.1151,
+            7.0942,
+            7.0272,
+            7.3802
+          ],
+          "min_ms": 6.7714,
+          "median_ms": 7.0942,
+          "max_ms": 7.3802,
+          "median_us_per_word": 7.094
+        }
+      ]
+    },
+    "failure_modes": {
+      "broken_reference": {
+        "mode": "broken-ref",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 23,
+        "passed_count": 0,
+        "failed_count": 23,
+        "passed_names": [],
+        "failed_names": [
+          "word beginning with a",
+          "word beginning with e",
+          "word beginning with i",
+          "word beginning with o",
+          "word beginning with u",
+          "word beginning with a vowel and followed by a qu",
+          "word beginning with p",
+          "word beginning with k",
+          "word beginning with x",
+          "word beginning with q without a following u",
+          "word beginning with consonant and vowel containing qu",
+          "word beginning with ch",
+          "word beginning with qu",
+          "word beginning with qu and a preceding consonant",
+          "word beginning with th",
+          "word beginning with thr",
+          "word beginning with sch",
+          "word beginning with yt",
+          "word beginning with xr",
+          "y is treated like a consonant at the beginning of a word",
+          "y is treated like a vowel at the end of a consonant cluster",
+          "y as the second letter in a two-letter word",
+          "a whole phrase"
+        ]
+      },
+      "zero_test": {
+        "mode": "zero-test",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 0,
+        "passed_count": 0,
+        "failed_count": 0,
+        "passed_names": [
+          null
+        ],
+        "failed_names": [
+          null
+        ]
+      },
+      "nonzero_exit": {
+        "mode": "nonzero-exit",
+        "child_returncode": 1,
+        "check_exit_code": 1,
+        "total_count": 23,
+        "passed_count": 23,
+        "failed_count": 0,
+        "passed_names": [
+          "word beginning with a",
+          "word beginning with e",
+          "word beginning with i",
+          "word beginning with o",
+          "word beginning with u",
+          "word beginning with a vowel and followed by a qu",
+          "word beginning with p",
+          "word beginning with k",
+          "word beginning with x",
+          "word beginning with q without a following u",
+          "word beginning with consonant and vowel containing qu",
+          "word beginning with ch",
+          "word beginning with qu",
+          "word beginning with qu and a preceding consonant",
+          "word beginning with th",
+          "word beginning with thr",
+          "word beginning with sch",
+          "word beginning with yt",
+          "word beginning with xr",
+          "y is treated like a consonant at the beginning of a word",
+          "y is treated like a vowel at the end of a consonant cluster",
+          "y as the second letter in a two-letter word",
+          "a whole phrase"
+        ],
+        "failed_names": []
+      },
+      "learner_stub": {
+        "mode": "stub",
+        "child_returncode": 0,
+        "check_exit_code": 1,
+        "total_count": 23,
+        "passed_count": 0,
+        "failed_count": 23,
+        "passed_names": [],
+        "failed_names": [
+          "word beginning with a",
+          "word beginning with e",
+          "word beginning with i",
+          "word beginning with o",
+          "word beginning with u",
+          "word beginning with a vowel and followed by a qu",
+          "word beginning with p",
+          "word beginning with k",
+          "word beginning with x",
+          "word beginning with q without a following u",
+          "word beginning with consonant and vowel containing qu",
+          "word beginning with ch",
+          "word beginning with qu",
+          "word beginning with qu and a preceding consonant",
+          "word beginning with th",
+          "word beginning with thr",
+          "word beginning with sch",
+          "word beginning with yt",
+          "word beginning with xr",
+          "y is treated like a consonant at the beginning of a word",
+          "y is treated like a vowel at the end of a consonant cluster",
+          "y as the second letter in a two-letter word",
+          "a whole phrase"
+        ]
+      }
+    }
+  },
+  "exit_code": 0
+}
