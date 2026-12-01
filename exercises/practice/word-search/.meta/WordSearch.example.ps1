@@ -98,15 +98,22 @@ Class WordSearch {
         return $present.Count -eq $word.Length
     }
 
-    [PSObject] hidden TestMatching($start, $end, $lenght) {
+    [PSObject] hidden TestMatching($start, $end, $span) {
         <#
         .DESCRIPTION
         A helper function to check if a possible start and end match a potential word, and which direction it is matching to.
         #>
-        $horizontalMatch = ($start[0] -eq $end[0]) -and ([Math]::Abs($start[1] - $end[1]) -eq $lenght)
-        $verticalMatch   = ($start[1] -eq $end[1]) -and ([Math]::Abs($start[0] - $end[0]) -eq $lenght)
-        $dexDiagMatch    = ($start[0] - $end[0] -eq $start[1] - $end[1]) -and ([Math]::Abs($start[0] - $end[0]) -eq $lenght)
-        $sinDiagMatch    = ($start[0] + $start[1] -eq $end[0] + $end[1]) -and ([Math]::Abs($start[0] - $end[0]) -eq $lenght)
+        # Invariant: a straight-line word of length L spans (L - 1) steps along one axis
+        # or equal-magnitude steps along both axes, which prevents row/column wrapping.
+        $rowDelta = $end[0] - $start[0]
+        $colDelta = $end[1] - $start[1]
+        $absRowDelta = [Math]::Abs($rowDelta)
+        $absColDelta = [Math]::Abs($colDelta)
+
+        $horizontalMatch = ($rowDelta -eq 0) -and ($absColDelta -eq $span)
+        $verticalMatch   = ($colDelta -eq 0) -and ($absRowDelta -eq $span)
+        $dexDiagMatch    = ($rowDelta -eq $colDelta) -and ($absRowDelta -eq $span)
+        $sinDiagMatch    = ($rowDelta -eq -$colDelta) -and ($absRowDelta -eq $span)
 
         $match = switch ($true) {
             $horizontalMatch {@{IsMatch=$true ; Direction="horizontal"}}
