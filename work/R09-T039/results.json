@@ -1,0 +1,611 @@
+{
+  "task_id": "R09-T039",
+  "exercise": "exercises/practice/list-ops",
+  "tool_versions": {
+    "python3": "3.9.6",
+    "pwsh": "PowerShell 7.7.0"
+  },
+  "expected_enabled_test_count": 24,
+  "anchors": [
+    "ListOps test cases",
+    "empty lists",
+    "list to empty list"
+  ],
+  "learner_hashes": {
+    "before": {
+      "solution": "7ac92f7feea947ff92eeab751223ac795a9aca85632eea1846424f0872479583",
+      "test": "06c754df310d2f75ef2e41bad88a1dfed7111c8b297417d475edd803609a01d5"
+    },
+    "after": {
+      "solution": "7ac92f7feea947ff92eeab751223ac795a9aca85632eea1846424f0872479583",
+      "test": "06c754df310d2f75ef2e41bad88a1dfed7111c8b297417d475edd803609a01d5"
+    },
+    "unchanged": true
+  },
+  "reference_run": {
+    "name": "reference",
+    "returncode": 0,
+    "report": {
+      "executed": true,
+      "returncode": 0,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 24,
+      "passed_count": 24,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "tests": [
+        {
+          "name": "empty lists",
+          "expandedPath": "ListOps test cases.append method.empty lists",
+          "result": "Passed"
+        },
+        {
+          "name": "list to empty list",
+          "expandedPath": "ListOps test cases.append method.list to empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list to list",
+          "expandedPath": "ListOps test cases.append method.empty list to list",
+          "result": "Passed"
+        },
+        {
+          "name": "non-empty lists",
+          "expandedPath": "ListOps test cases.append method.non-empty lists",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.concatenate method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "list of lists",
+          "expandedPath": "ListOps test cases.concatenate method.list of lists",
+          "result": "Passed"
+        },
+        {
+          "name": "list of nested lists",
+          "expandedPath": "ListOps test cases.concatenate method.list of nested lists",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.filter method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "non-empty list",
+          "expandedPath": "ListOps test cases.filter method.non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.length method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "non-empty list",
+          "expandedPath": "ListOps test cases.length method.non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.map method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "non-empty list",
+          "expandedPath": "ListOps test cases.map method.non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.fold left method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "direction independent function applied to non-empty list",
+          "expandedPath": "ListOps test cases.fold left method.direction independent function applied to non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "direction dependent function applied to non-empty list",
+          "expandedPath": "ListOps test cases.fold left method.direction dependent function applied to non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.fold right method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "direction independent function applied to non-empty list",
+          "expandedPath": "ListOps test cases.fold right method.direction independent function applied to non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "direction dependent function applied to non-empty list",
+          "expandedPath": "ListOps test cases.fold right method.direction dependent function applied to non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "add string",
+          "expandedPath": "ListOps test cases.fold right method.add string",
+          "result": "Passed"
+        },
+        {
+          "name": "empty list",
+          "expandedPath": "ListOps test cases.reverse method.empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "non-empty list",
+          "expandedPath": "ListOps test cases.reverse method.non-empty list",
+          "result": "Passed"
+        },
+        {
+          "name": "list of lists is not flattened",
+          "expandedPath": "ListOps test cases.reverse method.list of lists is not flattened",
+          "result": "Passed"
+        },
+        {
+          "name": "reverse mixed types",
+          "expandedPath": "ListOps test cases.reverse method.reverse mixed types",
+          "result": "Passed"
+        }
+      ],
+      "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[32m[+] /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_vtjmcvyo/list-ops/ListOps.tests.ps1\u001b[0m\u001b[90m 298ms\u001b[0m\u001b[90m (24 tests)\u001b[0m\n\u001b[97mTests completed in 303ms\u001b[0m\n\u001b[32mTests Passed: 24, \u001b[0m\u001b[90mFailed: 0, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":24,\"passedCount\":24,\"failedCount\":0,\"skippedCount\":0,\"tests\":[{\"name\":\"empty lists\",\"expandedPath\":\"ListOps test cases.append method.empty lists\",\"result\":\"Passed\"},{\"name\":\"list to empty list\",\"expandedPath\":\"ListOps test cases.append method.list to empty list\",\"result\":\"Passed\"},{\"name\":\"empty list to list\",\"expandedPath\":\"ListOps test cases.append method.empty list to list\",\"result\":\"Passed\"},{\"name\":\"non-empty lists\",\"expandedPath\":\"ListOps test cases.append method.non-empty lists\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.concatenate method.empty list\",\"result\":\"Passed\"},{\"name\":\"list of lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of lists\",\"result\":\"Passed\"},{\"name\":\"list of nested lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of nested lists\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.filter method.empty list\",\"result\":\"Passed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.filter method.non-empty list\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.length method.empty list\",\"result\":\"Passed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.length method.non-empty list\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.map method.empty list\",\"result\":\"Passed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.map method.non-empty list\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold left method.empty list\",\"result\":\"Passed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction independent function applied to non-empty list\",\"result\":\"Passed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction dependent function applied to non-empty list\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold right method.empty list\",\"result\":\"Passed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction independent function applied to non-empty list\",\"result\":\"Passed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction dependent function applied to non-empty list\",\"result\":\"Passed\"},{\"name\":\"add string\",\"expandedPath\":\"ListOps test cases.fold right method.add string\",\"result\":\"Passed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.reverse method.empty list\",\"result\":\"Passed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.reverse method.non-empty list\",\"result\":\"Passed\"},{\"name\":\"list of lists is not flattened\",\"expandedPath\":\"ListOps test cases.reverse method.list of lists is not flattened\",\"result\":\"Passed\"},{\"name\":\"reverse mixed types\",\"expandedPath\":\"ListOps test cases.reverse method.reverse mixed types\",\"result\":\"Passed\"}]}\n",
+      "stderr": ""
+    },
+    "working_tree_hashes_unchanged": true
+  },
+  "failure_mode_checks": {
+    "assertion_failure": {
+      "name": "assertion_failure",
+      "returncode": 1,
+      "report": {
+        "executed": true,
+        "returncode": 1,
+        "pwsh_version": "7.7.0",
+        "pester_version": "6.2.0",
+        "total_count": 24,
+        "passed_count": 0,
+        "failed_count": 24,
+        "skipped_count": 0,
+        "tests": [
+          {
+            "name": "empty lists",
+            "expandedPath": "ListOps test cases.append method.empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list to empty list",
+            "expandedPath": "ListOps test cases.append method.list to empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list to list",
+            "expandedPath": "ListOps test cases.append method.empty list to list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty lists",
+            "expandedPath": "ListOps test cases.append method.non-empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.concatenate method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list of nested lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of nested lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.filter method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.filter method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.length method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.length method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.map method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.map method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold left method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold right method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "add string",
+            "expandedPath": "ListOps test cases.fold right method.add string",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.reverse method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.reverse method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists is not flattened",
+            "expandedPath": "ListOps test cases.reverse method.list of lists is not flattened",
+            "result": "Failed"
+          },
+          {
+            "name": "reverse mixed types",
+            "expandedPath": "ListOps test cases.reverse method.reverse mixed types",
+            "result": "Failed"
+          }
+        ],
+        "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.empty lists\u001b[0m\u001b[90m 41ms\u001b[0m\n\u001b[91m Expected exactly 'wrong', but got $null.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:11\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.list to empty list\u001b[0m\u001b[90m 10ms\u001b[0m\n\u001b[91m Expected exactly 'wrong', but got @(1, 2, 3, 4).\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:18\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.empty list to list\u001b[0m\u001b[90m 6ms\u001b[0m\n\u001b[91m Expected exactly 'wrong', but got @(1, 2, 3, 4).\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:25\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.non-empty lists\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly 'wrong', but got @(1, 2, 2, 3, 4, 5).\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:32\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.empty list\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected exactly $null, but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:41\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.list of lists\u001b[0m\u001b[90m 6ms\u001b[0m\n\u001b[91m Expected exactly @(1, 2, 3, 4, 5, 6), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:48\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.list of nested lists\u001b[0m\u001b[90m 11ms\u001b[0m\n\u001b[91m Expected exactly @(1, 2, 3, @(), @(4, 5, 6)), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:55\u001b[0m\n\u001b[91m[-] ListOps test cases.filter method.empty list\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected exactly $null, but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:65\u001b[0m\n\u001b[91m[-] ListOps test cases.filter method.non-empty list\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected exactly @(1, 3, 5), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:73\u001b[0m\n\u001b[91m[-] ListOps test cases.length method.empty list\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected exactly 0, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:82\u001b[0m\n\u001b[91m[-] ListOps test cases.length method.non-empty list\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected exactly 4, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:89\u001b[0m\n\u001b[91m[-] ListOps test cases.map method.empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly $null, but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:99\u001b[0m\n\u001b[91m[-] ListOps test cases.map method.non-empty list\u001b[0m\u001b[90m 26ms\u001b[0m\n\u001b[91m Expected exactly @(2, 4, 6, 8), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:107\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.empty list\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected exactly 2, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:117\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.direction independent function applied to non-empty list\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected exactly 15, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:125\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.direction dependent function applied to non-empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly 64, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:133\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.empty list\u001b[0m\u001b[90m 4ms\u001b[0m\n\u001b[91m Expected exactly 2, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:143\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.direction independent function applied to non-empty list\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m Expected exactly 15, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:151\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.direction dependent function applied to non-empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly 9, but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:159\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.add string\u001b[0m\u001b[90m 7ms\u001b[0m\n\u001b[91m Expected exactly 'exercism!', but got -1.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:167\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly $null, but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:176\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.non-empty list\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected exactly @(10, 8, 6, 4, 2), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:183\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.list of lists is not flattened\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m Expected exactly @(@(4, 5, 6), @(), 3, @(1, 2)), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:190\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.reverse mixed types\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m Expected exactly @(42, '@', 3.14, 'abc'), but got 'wrong'.\n\u001b[91m at $got | Should -BeExactly $want, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_cmtdwo1s/list-ops/ListOps.tests.ps1:197\u001b[0m\n\u001b[97mTests completed in 422ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 24, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":24,\"passedCount\":0,\"failedCount\":24,\"skippedCount\":0,\"tests\":[{\"name\":\"empty lists\",\"expandedPath\":\"ListOps test cases.append method.empty lists\",\"result\":\"Failed\"},{\"name\":\"list to empty list\",\"expandedPath\":\"ListOps test cases.append method.list to empty list\",\"result\":\"Failed\"},{\"name\":\"empty list to list\",\"expandedPath\":\"ListOps test cases.append method.empty list to list\",\"result\":\"Failed\"},{\"name\":\"non-empty lists\",\"expandedPath\":\"ListOps test cases.append method.non-empty lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.concatenate method.empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of lists\",\"result\":\"Failed\"},{\"name\":\"list of nested lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of nested lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.filter method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.filter method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.length method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.length method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.map method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.map method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold left method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold right method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"add string\",\"expandedPath\":\"ListOps test cases.fold right method.add string\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.reverse method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.reverse method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists is not flattened\",\"expandedPath\":\"ListOps test cases.reverse method.list of lists is not flattened\",\"result\":\"Failed\"},{\"name\":\"reverse mixed types\",\"expandedPath\":\"ListOps test cases.reverse method.reverse mixed types\",\"result\":\"Failed\"}]}\n",
+        "stderr": ""
+      },
+      "working_tree_hashes_unchanged": true
+    },
+    "zero_test_run": {
+      "name": "zero_test_run",
+      "returncode": 1,
+      "report": {
+        "executed": true,
+        "returncode": 1,
+        "pwsh_version": "7.7.0",
+        "pester_version": "6.2.0",
+        "total_count": 0,
+        "passed_count": 0,
+        "failed_count": 0,
+        "skipped_count": 0,
+        "tests": [],
+        "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[97mTests completed in 46ms\u001b[0m\n\u001b[32mTests Passed: 0, \u001b[0m\u001b[90mFailed: 0, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":0,\"passedCount\":0,\"failedCount\":0,\"skippedCount\":0,\"tests\":[]}\n",
+        "stderr": ""
+      },
+      "working_tree_hashes_unchanged": true
+    },
+    "nonzero_child_exit": {
+      "name": "nonzero_child_exit",
+      "returncode": 1,
+      "report": {
+        "executed": true,
+        "returncode": 1,
+        "pwsh_version": "7.7.0",
+        "pester_version": "6.2.0",
+        "total_count": 24,
+        "passed_count": 0,
+        "failed_count": 24,
+        "skipped_count": 0,
+        "tests": [
+          {
+            "name": "empty lists",
+            "expandedPath": "ListOps test cases.append method.empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list to empty list",
+            "expandedPath": "ListOps test cases.append method.list to empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list to list",
+            "expandedPath": "ListOps test cases.append method.empty list to list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty lists",
+            "expandedPath": "ListOps test cases.append method.non-empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.concatenate method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list of nested lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of nested lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.filter method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.filter method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.length method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.length method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.map method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.map method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold left method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold right method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "add string",
+            "expandedPath": "ListOps test cases.fold right method.add string",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.reverse method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.reverse method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists is not flattened",
+            "expandedPath": "ListOps test cases.reverse method.list of lists is not flattened",
+            "result": "Failed"
+          },
+          {
+            "name": "reverse mixed types",
+            "expandedPath": "ListOps test cases.reverse method.reverse mixed types",
+            "result": "Failed"
+          }
+        ],
+        "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_py9nmkq6/list-ops/ListOps.tests.ps1 failed with:\u001b[0m\n\u001b[91mParseException: At /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_py9nmkq6/list-ops/ListOps.ps1:1 char:17\n\u001b[91m+ Function Broken { syntax error\n\u001b[91m+                 ~\n\u001b[91mMissing closing '}' in statement block or type definition.\n\u001b[91mat <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_py9nmkq6/list-ops/ListOps.tests.ps1:2\u001b[0m\n\u001b[97mTests completed in 168ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 24, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n\u001b[91mContainer failed: 1\u001b[0m\n\u001b[91m  - /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_py9nmkq6/list-ops/ListOps.tests.ps1\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":24,\"passedCount\":0,\"failedCount\":24,\"skippedCount\":0,\"tests\":[{\"name\":\"empty lists\",\"expandedPath\":\"ListOps test cases.append method.empty lists\",\"result\":\"Failed\"},{\"name\":\"list to empty list\",\"expandedPath\":\"ListOps test cases.append method.list to empty list\",\"result\":\"Failed\"},{\"name\":\"empty list to list\",\"expandedPath\":\"ListOps test cases.append method.empty list to list\",\"result\":\"Failed\"},{\"name\":\"non-empty lists\",\"expandedPath\":\"ListOps test cases.append method.non-empty lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.concatenate method.empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of lists\",\"result\":\"Failed\"},{\"name\":\"list of nested lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of nested lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.filter method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.filter method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.length method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.length method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.map method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.map method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold left method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold right method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"add string\",\"expandedPath\":\"ListOps test cases.fold right method.add string\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.reverse method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.reverse method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists is not flattened\",\"expandedPath\":\"ListOps test cases.reverse method.list of lists is not flattened\",\"result\":\"Failed\"},{\"name\":\"reverse mixed types\",\"expandedPath\":\"ListOps test cases.reverse method.reverse mixed types\",\"result\":\"Failed\"}]}\n",
+        "stderr": ""
+      },
+      "working_tree_hashes_unchanged": true
+    },
+    "learner_stub": {
+      "name": "learner_stub",
+      "returncode": 1,
+      "report": {
+        "executed": true,
+        "returncode": 1,
+        "pwsh_version": "7.7.0",
+        "pester_version": "6.2.0",
+        "total_count": 24,
+        "passed_count": 0,
+        "failed_count": 24,
+        "skipped_count": 0,
+        "tests": [
+          {
+            "name": "empty lists",
+            "expandedPath": "ListOps test cases.append method.empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list to empty list",
+            "expandedPath": "ListOps test cases.append method.list to empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list to list",
+            "expandedPath": "ListOps test cases.append method.empty list to list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty lists",
+            "expandedPath": "ListOps test cases.append method.non-empty lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.concatenate method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of lists",
+            "result": "Failed"
+          },
+          {
+            "name": "list of nested lists",
+            "expandedPath": "ListOps test cases.concatenate method.list of nested lists",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.filter method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.filter method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.length method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.length method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.map method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.map method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold left method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold left method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.fold right method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction independent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction independent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "direction dependent function applied to non-empty list",
+            "expandedPath": "ListOps test cases.fold right method.direction dependent function applied to non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "add string",
+            "expandedPath": "ListOps test cases.fold right method.add string",
+            "result": "Failed"
+          },
+          {
+            "name": "empty list",
+            "expandedPath": "ListOps test cases.reverse method.empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "non-empty list",
+            "expandedPath": "ListOps test cases.reverse method.non-empty list",
+            "result": "Failed"
+          },
+          {
+            "name": "list of lists is not flattened",
+            "expandedPath": "ListOps test cases.reverse method.list of lists is not flattened",
+            "result": "Failed"
+          },
+          {
+            "name": "reverse mixed types",
+            "expandedPath": "ListOps test cases.reverse method.reverse mixed types",
+            "result": "Failed"
+          }
+        ],
+        "stdout": "\u001b[95m\n\u001b[95mRunning tests from 1 files.\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.empty lists\u001b[0m\u001b[90m 22ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Append, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:31\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:8\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.list to empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Append, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:31\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:15\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.empty list to list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Append, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:31\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:22\u001b[0m\n\u001b[91m[-] ListOps test cases.append method.non-empty lists\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Append, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:31\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:29\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Concatenate, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:39\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:38\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.list of lists\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Concatenate, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:39\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:45\u001b[0m\n\u001b[91m[-] ListOps test cases.concatenate method.list of nested lists\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Concatenate, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:39\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:52\u001b[0m\n\u001b[91m[-] ListOps test cases.filter method.empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Filter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:48\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:62\u001b[0m\n\u001b[91m[-] ListOps test cases.filter method.non-empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Filter, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:48\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:70\u001b[0m\n\u001b[91m[-] ListOps test cases.length method.empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Get-Length, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:56\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:79\u001b[0m\n\u001b[91m[-] ListOps test cases.length method.non-empty list\u001b[0m\u001b[90m 5ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Get-Length, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:56\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:86\u001b[0m\n\u001b[91m[-] ListOps test cases.map method.empty list\u001b[0m\u001b[90m 6ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Map, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:65\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:96\u001b[0m\n\u001b[91m[-] ListOps test cases.map method.non-empty list\u001b[0m\u001b[90m 2ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Map, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:65\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:104\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.empty list\u001b[0m\u001b[90m 6ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldl, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:75\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:114\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.direction independent function applied to non-empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldl, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:75\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:122\u001b[0m\n\u001b[91m[-] ListOps test cases.fold left method.direction dependent function applied to non-empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldl, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:75\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:130\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldr, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:85\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:140\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.direction independent function applied to non-empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldr, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:85\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:148\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.direction dependent function applied to non-empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldr, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:85\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:156\u001b[0m\n\u001b[91m[-] ListOps test cases.fold right method.add string\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Foldr, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:85\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:164\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.empty list\u001b[0m\u001b[90m 3ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Reverse, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:93\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:173\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.non-empty list\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Reverse, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:93\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:180\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.list of lists is not flattened\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Reverse, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:93\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:187\u001b[0m\n\u001b[91m[-] ListOps test cases.reverse method.reverse mixed types\u001b[0m\u001b[90m 1ms\u001b[0m\n\u001b[91m RuntimeException: Please implement this function\n\u001b[91m at Invoke-Reverse, /private/var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.ps1:93\n\u001b[91m at <ScriptBlock>, /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t039_d3bcvt86/list-ops/ListOps.tests.ps1:194\u001b[0m\n\u001b[97mTests completed in 319ms\u001b[0m\n\u001b[97mTests Passed: 0, \u001b[0m\u001b[91mFailed: 24, \u001b[0m\u001b[90mSkipped: 0, \u001b[0m\u001b[90mInconclusive: 0, \u001b[0m\u001b[90mNotRun: 0\u001b[0m\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":24,\"passedCount\":0,\"failedCount\":24,\"skippedCount\":0,\"tests\":[{\"name\":\"empty lists\",\"expandedPath\":\"ListOps test cases.append method.empty lists\",\"result\":\"Failed\"},{\"name\":\"list to empty list\",\"expandedPath\":\"ListOps test cases.append method.list to empty list\",\"result\":\"Failed\"},{\"name\":\"empty list to list\",\"expandedPath\":\"ListOps test cases.append method.empty list to list\",\"result\":\"Failed\"},{\"name\":\"non-empty lists\",\"expandedPath\":\"ListOps test cases.append method.non-empty lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.concatenate method.empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of lists\",\"result\":\"Failed\"},{\"name\":\"list of nested lists\",\"expandedPath\":\"ListOps test cases.concatenate method.list of nested lists\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.filter method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.filter method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.length method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.length method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.map method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.map method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold left method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold left method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.fold right method.empty list\",\"result\":\"Failed\"},{\"name\":\"direction independent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction independent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"direction dependent function applied to non-empty list\",\"expandedPath\":\"ListOps test cases.fold right method.direction dependent function applied to non-empty list\",\"result\":\"Failed\"},{\"name\":\"add string\",\"expandedPath\":\"ListOps test cases.fold right method.add string\",\"result\":\"Failed\"},{\"name\":\"empty list\",\"expandedPath\":\"ListOps test cases.reverse method.empty list\",\"result\":\"Failed\"},{\"name\":\"non-empty list\",\"expandedPath\":\"ListOps test cases.reverse method.non-empty list\",\"result\":\"Failed\"},{\"name\":\"list of lists is not flattened\",\"expandedPath\":\"ListOps test cases.reverse method.list of lists is not flattened\",\"result\":\"Failed\"},{\"name\":\"reverse mixed types\",\"expandedPath\":\"ListOps test cases.reverse method.reverse mixed types\",\"result\":\"Failed\"}]}\n",
+        "stderr": ""
+      },
+      "working_tree_hashes_unchanged": true
+    }
+  },
+  "assertions": {
+    "stub_unsolved": true,
+    "working_tree_hashes_unchanged": true,
+    "reference_passes_all_enabled_cases": true,
+    "assertion_failure_rejected": true,
+    "zero_test_run_rejected": true,
+    "nonzero_child_exit_rejected": true,
+    "learner_stub_rejected": true
+  },
+  "exit_code": 0
+}
