@@ -1,0 +1,101 @@
+{
+  "task_id": "R09-T042",
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "tools/course_checks/r09-t042.py"
+  ],
+  "tool_versions": {
+    "python3": "3.9.6",
+    "pwsh": "PowerShell 7.7.0",
+    "configlet": null
+  },
+  "learner_hashes": {
+    "ArmstrongNumbers.ps1": {
+      "before": "0136b1cb4043da5cd69bab7a1fd8408aaa9bcc0bc15651f75c9f09f614b44277",
+      "after": "0136b1cb4043da5cd69bab7a1fd8408aaa9bcc0bc15651f75c9f09f614b44277"
+    },
+    "ArmstrongNumbers.tests.ps1": {
+      "before": "ab12ab3134ea49c27699468183ff0fadba7b77f56be4c5d2372f6c0ae649bfc6",
+      "after": "ab12ab3134ea49c27699468183ff0fadba7b77f56be4c5d2372f6c0ae649bfc6"
+    },
+    "unchanged": true
+  },
+  "expected": {
+    "stub_unsolved": true,
+    "hashes_unchanged": true,
+    "missing_anchors": [],
+    "missing_enabled_cases": [],
+    "unexpected_excluded_cases": [],
+    "two_copy_normalized_match": true,
+    "pester_executed": true,
+    "pester_returncode": 0,
+    "pester_total_count": 9,
+    "pester_failed_count": 0,
+    "failure_modes_rejected": true
+  },
+  "actual": {
+    "task_id": "R09-T042",
+    "exercise": "exercises/practice/armstrong-numbers",
+    "stub_unsolved": true,
+    "hashes_unchanged": true,
+    "round_trip": {
+      "total_toml_entries": 11,
+      "enabled_count": 9,
+      "excluded_count": 2,
+      "pester_describes": [
+        "Test Invoke-ArmstrongNumbers.ps1"
+      ],
+      "pester_it_cases": [
+        "Zero is an Armstrong number",
+        "Single-digit numbers are Armstrong numbers",
+        "There are no two-digit Armstrong numbers",
+        "Three-digit number that is an Armstrong number",
+        "Three-digit number that is not an Armstrong number",
+        "Four-digit number that is an Armstrong number",
+        "Four-digit number that is not an Armstrong number",
+        "Seven-digit number that is an Armstrong number",
+        "Seven-digit number that is not an Armstrong number"
+      ],
+      "missing_anchors": [],
+      "missing_enabled_cases": [],
+      "unexpected_excluded_cases": [],
+      "two_copy_normalized_match": true
+    },
+    "pester": {
+      "executed": true,
+      "returncode": 0,
+      "pwsh_version": "7.7.0",
+      "pester_version": "6.2.0",
+      "total_count": 9,
+      "passed_count": 9,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "stdout": "\nRunning tests from 1 files.\n[+] /var/folders/r1/mzkm7h65767dxlx6gkxkl3hc0000gn/T/r09_t042_pester_5o_m_vzu/armstrong-numbers/ArmstrongNumbers.tests.ps1 176ms (9 tests)\nTests completed in 181ms\nTests Passed: 9, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0\n__PESTER_JSON__{\"pwshVersion\":\"7.7.0\",\"pesterVersion\":\"6.2.0\",\"totalCount\":9,\"passedCount\":9,\"failedCount\":0,\"skippedCount\":0}\n",
+      "stderr": ""
+    }
+  },
+  "failure_modes": {
+    "assertion_failure": {
+      "exit_code": 1,
+      "failed_count": 5,
+      "total_count": 9,
+      "rejected_nonzero": true
+    },
+    "zero_test_run": {
+      "exit_code": 1,
+      "total_count": 0,
+      "rejected_nonzero": true
+    },
+    "nonzero_child_exit": {
+      "exit_code": 1,
+      "child_returncode": 1,
+      "rejected_nonzero": true
+    },
+    "learner_stub_fails": {
+      "exit_code": 1,
+      "failed_count": 9,
+      "rejected_nonzero": true
+    }
+  },
+  "exit_code": 0
+}
