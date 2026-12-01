@@ -159,6 +159,11 @@ Class Zipper {
     }
 
     static [Zipper] FromTree([Tree] $tree) {
-        return [Zipper]::new($tree.Value, $tree.Left, $tree.Right, @())
+        # Focusing at the root starts with an empty ancestor breadcrumb trail while retaining both subtrees.
+        [Path[]] $emptyTrail = @()
+        $focusValue = $tree.Value
+        $leftSubtree = $tree.Left
+        $rightSubtree = $tree.Right
+        return [Zipper]::new($focusValue, $leftSubtree, $rightSubtree, $emptyTrail)
     }
 }

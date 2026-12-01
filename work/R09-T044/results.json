@@ -1,0 +1,271 @@
+{
+  "task_id": "R09-T044",
+  "exercise": "exercises/practice/zipper",
+  "tool_versions": {
+    "python3": "3.9.6",
+    "pwsh": "PowerShell 7.7.0",
+    "pester": "6.2.0"
+  },
+  "learner_hashes": {
+    "Zipper.ps1": {
+      "before": "9c1a267275595a91c15903424a4d5ac489a95ae4941c4987f1ab8a5e8176101f",
+      "after": "9c1a267275595a91c15903424a4d5ac489a95ae4941c4987f1ab8a5e8176101f"
+    },
+    "Zipper.tests.ps1": {
+      "before": "1f26f222c6cd730feedc0d03af036a3be20b21eccdb3d660eaaf34648851215e",
+      "after": "1f26f222c6cd730feedc0d03af036a3be20b21eccdb3d660eaaf34648851215e"
+    }
+  },
+  "anchor_cases": [
+    "data is retained",
+    "left, right and value"
+  ],
+  "trace_before": {
+    "zipperType": "Zipper",
+    "dataRetained": true,
+    "leftRightValue": 3,
+    "leftRightValueType": "System.Int32",
+    "zipperPublicMethods": [
+      "Boolean Equals(System.Object)",
+      "Zipper FromTree(Tree)",
+      "Tree get_Left()",
+      "Path[] get_Path()",
+      "Tree get_Right()",
+      "Int32 get_Value()",
+      "Int32 GetValue()",
+      "Zipper GoLeft()",
+      "Zipper GoRight()",
+      "Zipper GoUp()",
+      "Void set_Left(Tree)",
+      "Void set_Path(Path[])",
+      "Void set_Right(Tree)",
+      "Void set_Value(Int32)",
+      "Zipper SetLeft(Tree)",
+      "Zipper SetRight(Tree)",
+      "Zipper SetValue(Int32)",
+      "Tree ToTree()"
+    ]
+  },
+  "trace_after": {
+    "zipperType": "Zipper",
+    "dataRetained": true,
+    "leftRightValue": 3,
+    "leftRightValueType": "System.Int32",
+    "zipperPublicMethods": [
+      "Boolean Equals(System.Object)",
+      "Zipper FromTree(Tree)",
+      "Tree get_Left()",
+      "Path[] get_Path()",
+      "Tree get_Right()",
+      "Int32 get_Value()",
+      "Int32 GetValue()",
+      "Zipper GoLeft()",
+      "Zipper GoRight()",
+      "Zipper GoUp()",
+      "Void set_Left(Tree)",
+      "Void set_Path(Path[])",
+      "Void set_Right(Tree)",
+      "Void set_Value(Int32)",
+      "Zipper SetLeft(Tree)",
+      "Zipper SetRight(Tree)",
+      "Zipper SetValue(Int32)",
+      "Tree ToTree()"
+    ]
+  },
+  "pester_before": {
+    "executed": true,
+    "returncode": 0,
+    "total_count": 14,
+    "passed_count": 14,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "data is retained",
+        "expandedPath": "Zipper test cases.data is retained",
+        "result": "Passed"
+      },
+      {
+        "name": "left, right and value",
+        "expandedPath": "Zipper test cases.left, right and value",
+        "result": "Passed"
+      },
+      {
+        "name": "dead end",
+        "expandedPath": "Zipper test cases.dead end",
+        "result": "Passed"
+      },
+      {
+        "name": "tree from deep focus",
+        "expandedPath": "Zipper test cases.tree from deep focus",
+        "result": "Passed"
+      },
+      {
+        "name": "traversing GoUp from top",
+        "expandedPath": "Zipper test cases.traversing GoUp from top",
+        "result": "Passed"
+      },
+      {
+        "name": "left, right, and up",
+        "expandedPath": "Zipper test cases.left, right, and up",
+        "result": "Passed"
+      },
+      {
+        "name": "test ability to descend multiple levels and return",
+        "expandedPath": "Zipper test cases.test ability to descend multiple levels and return",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value",
+        "expandedPath": "Zipper test cases.set_value",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value after traversing up",
+        "expandedPath": "Zipper test cases.set_value after traversing up",
+        "result": "Passed"
+      },
+      {
+        "name": "set_left with leaf",
+        "expandedPath": "Zipper test cases.set_left with leaf",
+        "result": "Passed"
+      },
+      {
+        "name": "set_right with null",
+        "expandedPath": "Zipper test cases.set_right with null",
+        "result": "Passed"
+      },
+      {
+        "name": "set_right with subtree",
+        "expandedPath": "Zipper test cases.set_right with subtree",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value on deep focus",
+        "expandedPath": "Zipper test cases.set_value on deep focus",
+        "result": "Passed"
+      },
+      {
+        "name": "different paths to same zipper",
+        "expandedPath": "Zipper test cases.different paths to same zipper",
+        "result": "Passed"
+      }
+    ],
+    "stderr": ""
+  },
+  "pester_after": {
+    "executed": true,
+    "returncode": 0,
+    "total_count": 14,
+    "passed_count": 14,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "tests": [
+      {
+        "name": "data is retained",
+        "expandedPath": "Zipper test cases.data is retained",
+        "result": "Passed"
+      },
+      {
+        "name": "left, right and value",
+        "expandedPath": "Zipper test cases.left, right and value",
+        "result": "Passed"
+      },
+      {
+        "name": "dead end",
+        "expandedPath": "Zipper test cases.dead end",
+        "result": "Passed"
+      },
+      {
+        "name": "tree from deep focus",
+        "expandedPath": "Zipper test cases.tree from deep focus",
+        "result": "Passed"
+      },
+      {
+        "name": "traversing GoUp from top",
+        "expandedPath": "Zipper test cases.traversing GoUp from top",
+        "result": "Passed"
+      },
+      {
+        "name": "left, right, and up",
+        "expandedPath": "Zipper test cases.left, right, and up",
+        "result": "Passed"
+      },
+      {
+        "name": "test ability to descend multiple levels and return",
+        "expandedPath": "Zipper test cases.test ability to descend multiple levels and return",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value",
+        "expandedPath": "Zipper test cases.set_value",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value after traversing up",
+        "expandedPath": "Zipper test cases.set_value after traversing up",
+        "result": "Passed"
+      },
+      {
+        "name": "set_left with leaf",
+        "expandedPath": "Zipper test cases.set_left with leaf",
+        "result": "Passed"
+      },
+      {
+        "name": "set_right with null",
+        "expandedPath": "Zipper test cases.set_right with null",
+        "result": "Passed"
+      },
+      {
+        "name": "set_right with subtree",
+        "expandedPath": "Zipper test cases.set_right with subtree",
+        "result": "Passed"
+      },
+      {
+        "name": "set_value on deep focus",
+        "expandedPath": "Zipper test cases.set_value on deep focus",
+        "result": "Passed"
+      },
+      {
+        "name": "different paths to same zipper",
+        "expandedPath": "Zipper test cases.different paths to same zipper",
+        "result": "Passed"
+      }
+    ],
+    "stderr": ""
+  },
+  "failure_mode_checks": {
+    "learner_stub": {
+      "returncode": 1,
+      "total_count": 14,
+      "failed_count": 14
+    },
+    "zero_test_run": {
+      "returncode": 1,
+      "total_count": 0,
+      "failed_count": 0
+    },
+    "assertion_failure": {
+      "returncode": 1,
+      "total_count": 14,
+      "failed_count": 3
+    },
+    "nonzero_child_exit": {
+      "returncode": 1,
+      "total_count": 14,
+      "failed_count": 14
+    }
+  },
+  "assertions": {
+    "stub_unsolved": true,
+    "hashes_unchanged": true,
+    "before_passed_all": true,
+    "after_passed_all": true,
+    "before_after_outputs_and_api_match": true,
+    "stub_fails_tests": true,
+    "zero_test_fails": true,
+    "assertion_failure_fails": true,
+    "nonzero_child_exit_fails": true
+  },
+  "exit_code": 0
+}
