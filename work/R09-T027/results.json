@@ -1,0 +1,24 @@
+{
+  "task": "R09-T027",
+  "exercise": "exercises/practice/saddle-points",
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.5.2",
+    "pester": "6.2.0"
+  },
+  "reference_run": {
+    "TotalCount": 10,
+    "PassedCount": 10,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "FailedTests": [],
+    "PwshVersion": "7.5.2",
+    "PesterVersion": "6.2.0"
+  },
+  "micro_examples": {
+    "UnrolledIsArray": false,
+    "UnrolledType": "String",
+    "PreservedIsArray": true,
+    "PreservedCount": 1
+  }
+}
