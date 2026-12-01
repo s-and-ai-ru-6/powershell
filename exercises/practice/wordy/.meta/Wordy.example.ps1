@@ -26,6 +26,9 @@ Function Get-Answer() {
         [string]$Question
     )
 
+    # Complexity: O(n) time and O(n) space in question length / token count n
+    # (two regex passes, split, one validation scan, and one left-to-right evaluation scan).
+    # Invariant: every syntactically valid expression has an odd token count (2k + 1).
     $pattern = $OPERATORS.Keys -join '|'
     $stack = ($Question -replace $pattern, { $OPERATORS[$_.Value] } -replace "what|is|by|\?", '') -split " " -ne ""
 

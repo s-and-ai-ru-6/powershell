@@ -1,0 +1,65 @@
+{
+  "task": "R09-T025",
+  "exercise": "exercises/practice/wordy",
+  "tool_versions": {
+    "python": "3.9.6",
+    "pwsh": "7.5.2",
+    "pester": "6.2.0"
+  },
+  "reference_run": {
+    "TotalCount": 29,
+    "PassedCount": 29,
+    "FailedCount": 0,
+    "SkippedCount": 0,
+    "FailedTests": [],
+    "PwshVersion": "7.5.2",
+    "PesterVersion": "6.2.0"
+  },
+  "scaling": [
+    {
+      "tokens": 1,
+      "expected": 5,
+      "actual": 5,
+      "samples_ms": [
+        0.3771,
+        0.1767,
+        0.0844,
+        0.0705,
+        0.0667,
+        0.0678,
+        0.0937
+      ],
+      "median_ms": 0.0844
+    },
+    {
+      "tokens": 11,
+      "expected": 6,
+      "actual": 6,
+      "samples_ms": [
+        0.1767,
+        4.5033,
+        0.1141,
+        0.0894,
+        0.0877,
+        0.1039,
+        0.086
+      ],
+      "median_ms": 0.1039
+    },
+    {
+      "tokens": 51,
+      "expected": 26,
+      "actual": 26,
+      "samples_ms": [
+        0.1724,
+        0.1602,
+        0.1495,
+        0.1442,
+        0.1452,
+        0.1391,
+        0.1382
+      ],
+      "median_ms": 0.1452
+    }
+  ]
+}
